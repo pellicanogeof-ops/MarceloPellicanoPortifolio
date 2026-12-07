@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bathymetry | Marine Geophysical Methods | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="bathymetry-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">MARINE GEOPHYSICAL METHODS</span>
+                <h1>Bathymetry</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Marine Geophysical Methods topics">
+                <a class="topic-tab current" href="bathymetry.html" aria-current="page">Bathymetry</a>
+                <a class="topic-tab" href="../sonography/sonography.html">Sonography</a>
+                <a class="topic-tab" href="../seismic/seismic.html">Seismic</a>
+                <a class="topic-tab" href="../magnetic/magnetic.html">Magnetic</a>
+                <a class="topic-tab" href="../references/references-geophysics.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Marine Geophysical Methods › Bathymetry</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#motivation">1. Motivation</a></li>
+                    <li><a href="#physical-principles">2. Physical Principles</a></li>
+                    <li><a href="#beam-formation">3. Projector Arrays and Beam Formation</a></li>
+                    <li><a href="#resolution">4. Resolution</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Bathymetry Systems</h2>
+                <p class="topic-sub">Multibeam echosounders: principles, beam formation and resolution</p>
+
+                <section class="chapter">
+<h3 id="motivation">1. Motivation</h3>
+
+                <p>Sonar is a system to detect and remotely locate objects using sound (Street, 2000). There’s passive sonars (Figure 1) and actives sonars. Depth measurements were done by a weight attached to a rope until de development of a proper sonar in the late 80’s.</p>
+
+                <figure>
+                    <div id="biosonar-sim"></div>
+                    <noscript><img src="images/Figure1.svg" alt="Example of a passive sonar (biosonar) used by mammals to detect the position and distance of objects"></noscript>
+                    <figcaption>Figure 1. Interactive example of biosonar used by mammals to detect the position and distance of objects. Click the dolphin to send a click that travels to the fish and returns as an echo; drag the fish to change the distance.</figcaption>
+                </figure>
+
+                <p>Now a days the systems are developed and there’s a few methods with different technologies and principles as singlebeam, multisource, multibeam and multiphase (Figure 2).</p>
+
+                <figure>
+                    <img src="images/Figure2.png" alt="Bathymetry systems: multisource with a singlebeam array on top, singlebeam at bottom left and multibeam at bottom right">
+                    <figcaption>Figure 2 – Bathymetry different systems. Multisource on top with a singlebeam array. On the left bottom is the singlebeam method and on the right multibeam system.</figcaption>
+                </figure>
+
+                <p>The singlebeam system has a vertical ping rate at a single point on seabed and has a low coverage of seabed. On other hand, multisource systems have simultaneous singlebeam systems recording the seabed depth with a wide structure on the vessel with multiple transducers, this one is not very used due to the development of multibeam technology that acquires vertical and lateral points of seabed with a large dataset. The last one is the multiphase that infers ping with phase difference, and this is noise susceptible and has the largest system coverage. The goal described here is the multibeam system.</p>
+</section>
+
+<section class="chapter">
+<h3 id="physical-principles">2. Physical Principles</h3>
+
+                <p>Bathymetry is the determination of the thick water column at a point under the transducer with mechanical wave traveling underwater using the acoustic principles of reflection, diffraction and absorption. The acoustic source works for different purposes and has a wide frequency range 12-1000 KHz. Basic math for measuring a point on seabed is:</p>
+
+                <div class="equation">Depth (m) = ( sound velocity × time ) / 2</div>
+
+                <p>The question now is “how to produce a sound pulse and register it back?”. Figure 3 shows the ping cycle that explains the steps of ping producing and the elements on bathymetry system.</p>
+
+                <figure>
+                    <div id="ping-cycle-sim"></div>
+                    <noscript><img src="images/Figure3.svg" alt="Ping cycle showing the transmitter, transducer and receiver and the steps of sound wave generation and signal registration"></noscript>
+                    <figcaption>Figure 3 – Interactive ping cycle with the instrumentation elements Transmitter, Transducer and Receiver, showing the steps of the sound wave generation and the registration of the electrical signal from the receiver. Click a box to follow the signal: the front wave (orange) goes down and the bottom echo (blue) returns.</figcaption>
+                </figure>
+
+                <p>Transmitter generates the electrical signal with a delimited frequency range, and it goes to the transducer that converts the electrical signal into a sound wave. This wave travels to the water column and interacts to seabed by reflecting, absorbing and refracting the incident wave. The reflected waves are registered back, with a lower strength in the transducer that will convert the sound signal into an electrical signal and send it to the receiver. The receiver will amplify the electrical signal and determine the arrival time of the eco.</p>
+</section>
+
+<section class="chapter">
+<h3 id="beam-formation">3. Projector Arrays and Beam Formation</h3>
+
+                <p>Imagine a singlebeam system in which a transmitter source emits a wave pulse to ensonify an area below it. The front wave travels spherically spreading in all directions with uniform amplitude. This type of wave propagation is called isotropic expansion. This is not the option of a transmitter pulse for depth sounding because it’s impossible to determine the direction of returned echoes and for ensonifying multiple areas that aren’t interesting in depth definition.</p>
+
+                <p>Projector arrays are a group of isotropic sources that are used to transmit isotropic waves whose amplitude varies as function of angular location allowing projected pulses to have a degree of directivity. Directed pulses can be used to ensonify specific areas on the ocean floor, causing stronger echoes from these locations.</p>
+
+                <figure>
+                    <img src="images/Figure4.jpg" alt="Sonar geometry for transmitter and receiver, beam formation angles and swath behavior on the seafloor">
+                    <figcaption>Figure 4 – a) Sonar geometry for Transmitter (Tx), Receiver (Rx) and the combination result for beam formation revealing the phase detection from the stripes. b) Angles for Tx and Rx and the result of beam formation from those angles. c) The swath behavior on the seafloor for Tx, Rx and the result of swath formation.</figcaption>
+                </figure>
+</section>
+
+<section class="chapter">
+<h3 id="resolution">4. Resolution</h3>
+
+                <p>Multibeam systems are placed in different vehicles as small boats attached to a pole, hull-mounted vessels, Remote Operated Vehicles – ROV, Autonomous Underwater Vehicles - AUV, Uncrewed Surface Vessel - USV and others. In all vehicles, multibeam resolution will decrease with distance from seabed. Figure 5 shows the relation between low frequency with depth of investigation. On top of the frequency around 100 kHz shows a good beam forming quality close to nadir and a very small outer beams areas in gray. This means that beans forming distant from nadir will drop the accuracy of depth detection. This proportion increases as shown in 30 and 12 kHz examples below.</p>
+
+                <figure>
+                    <div id="swath-sim"></div>
+                    <noscript><img src="images/Figure5.svg" alt="Relationship between frequency and the depth at which resolution is lost in the outer beams"></noscript>
+                    <figcaption>Figure 5 – Interactive relationship between frequency and depth losing resolution in the outer beams (concept after Clarke, 2018). Frequency, depth, seabed type and FM are illustrative values.</figcaption>
+                </figure>
+
+                <p>A technical feature from multibeam systems is the beam width dimension that needs to be specified in two directions, along track (controlled by the transmit beam width) and across track (controlled by the receive beam width) as they may differ (Miller et al., 1997).</p>
+
+                <p>Amplitude detection reveals the intensity of transmitted signals usually near nadir, even though, few sonars still use it outside near nadir. Minimum resolution can’t be smaller than the footprint as the echo is integrated over that dimension (deMoustier, 1993).</p>
+
+                <p>Phase detection using a split aperture (deMoustier, 1993), is universally used rather than peak intensity. Resolution across track can be achieved based on phase detection. On the outer beams the resolution keeps finer than the footprint dimension.</p>
+</section>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="bathymetry-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

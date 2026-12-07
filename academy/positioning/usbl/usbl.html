@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USBL | Acoustic Positioning | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="../positioning-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">ACOUSTIC POSITIONING</span>
+                <h1>USBL</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Acoustic Positioning topics">
+                <a class="topic-tab current" href="usbl.html" aria-current="page">USBL</a>
+                <a class="topic-tab" href="../lbl/lbl.html">LBL</a>
+                <a class="topic-tab" href="../ins/ins.html">INS</a>
+                <a class="topic-tab" href="../calibrations/calibrations.html">Calibrations</a>
+                <a class="topic-tab" href="../references/references-positioning.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Acoustic Positioning › USBL</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#transducer-transponder">2. Transducer, transceiver and transponder</a></li>
+                    <li><a href="#how-it-works">3. How a USBL works</a></li>
+                    <li><a href="#absolute-position">4. From relative to absolute position</a></li>
+                    <li><a href="#accuracy-range">5. Accuracy and operating range</a></li>
+                    <li><a href="#applications">6. Applications</a></li>
+                    <li><a href="#summary">7. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Ultra-Short Baseline (USBL)</h2>
+                <p class="topic-sub">Acoustic positioning of subsea targets from a surface vessel</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+
+                    <p>Acoustic positioning answers a simple question: where is something that is underwater? Satellite navigation (GNSS) works very well at the surface, but its radio signals are not usable through seawater. Divers, ROVs, AUVs and seabed equipment are therefore located with sound.</p>
+
+                    <p>Several methods exist, and they differ in how many acoustic reference points are used and how far apart they are. In a <strong>Ultra-Short Baseline (USBL)</strong> system, all the receiving elements are grouped in one compact head under the vessel, so the system measures both the distance and the direction to a target from a single place. This is why the method is described as the positioning of underwater targets by acoustic means <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a>. It is also known as SSBL, for Super Short Baseline <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>. For the opposite idea, with transponders spread over the seabed, see <a href="../lbl/lbl.html">LBL</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="transducer-transponder">2. Transducer, transceiver and transponder</h3>
+
+                    <p>These three words look alike and are often mixed up, but they describe three different things. The difference is easier to see once you separate a <em>component</em> from a complete <em>instrument</em>.</p>
+
+                    <figure>
+                        <img src="images/transducer-transponder.svg" alt="Three panels comparing a transducer, a transceiver and a transponder">
+                        <figcaption>Figure 1 – The transducer is the basic component. The transceiver (on the ship) and the transponder (in the water) are instruments built around transducers. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <ul>
+                        <li><strong>Transducer.</strong> A device that converts energy from one form into another. In sonar it turns an electrical signal into a sound wave and turns an incoming sound wave back into an electrical signal. It is the same element that appears in the ping cycle of the <a href="../../geophysics/bathymetry/bathymetry.html#physical-principles">bathymetry system</a>. A transducer does not decide anything by itself: it only converts.</li>
+                        <li><strong>Transceiver.</strong> The ship-side unit, usually mounted on a pole under the vessel, that both <em>transmits</em> and <em>receives</em> <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a>. Its head holds an array of transducers, typically three or more, separated by a baseline of 10 cm or less <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a>. Exail describes the baseline as ranging from centimetres to decimetres <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                        <li><strong>Transponder (beacon).</strong> A self-contained unit placed on the seafloor or on an ROV, AUV or diver. It detects the pulse sent by the transceiver and answers with a pulse of its own <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a>. Inside it are one or more transducers, the electronics and a power source. A <em>responder</em> is a close relative that is normally triggered electrically, for example through a cable from the vehicle, instead of by the sound of the interrogation pulse.</li>
+                    </ul>
+
+                    
+                </section>
+
+                <section class="chapter">
+                    <h3 id="how-it-works">3. How a USBL works</h3>
+
+                    <figure>
+                        <div id="usbl-sim"></div>
+                        <noscript><img src="images/usbl-system.svg" alt="Ship with a transceiver on a pole, a transponder on the seabed, the slant range and the bearing angle"></noscript>
+                        <figcaption>Figure 2 – Interactive USBL system. The transceiver under the ship measures the slant range and the bearing angle to the transponder on the vehicle. Click the ship or the vehicle to follow the pulses, and change the bearing angle, depth and azimuth to see where the ROV or AUV is placed relative to the ship. Simple straight-path geometry, not to scale.</figcaption>
+                    </figure>
+
+                    <ol class="steps">
+                        <li><strong>Interrogation.</strong> The transceiver transmits an acoustic pulse.</li>
+                        <li><strong>Reply.</strong> The transponder detects the pulse and answers with its own <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a>.</li>
+                        <li><strong>Detection.</strong> The transceiver detects the reply.</li>
+                        <li><strong>Range.</strong> The system measures the time between transmission and detection of the reply and converts it into a distance <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a>.</li>
+                        <li><strong>Bearing.</strong> The same reply reaches each transducer of the array at a slightly different moment. A phase-differencing method uses this to estimate the direction to the transponder <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                        <li><strong>Relative position.</strong> With range and bearing, the position of the transponder relative to the transceiver is calculated <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                    </ol>
+
+                    <p><strong>Range.</strong> As in the echo sounder, the measured time covers a round trip, so the distance is half of what the sound travelled:</p>
+
+                    <div class="equation">Range (m) = ( sound velocity × travel time ) / 2</div>
+
+                    <p>In practice, the fixed reply delay of the transponder is also taken into account. The sound velocity comes from a sound velocity profile of the water column, see <a href="../../oceanography/svp/svp.html">SVP</a>.</p>
+
+                    <p><strong>Bearing.</strong> Figure 3 shows the idea with two transducers. The reply comes from one side, so it arrives at one transducer before the other. The extra path is Δ = d · sin θ, where d is the baseline. Measuring the phase difference gives Δ, and Δ gives the angle θ. A head with three or more transducers repeats this in more than one direction, which lets the system find the direction of the target in space.</p>
+
+                    <figure>
+                        <img src="images/usbl-bearing.svg" alt="Two transducers receiving the same wavefront with an extra path that gives the bearing angle">
+                        <figcaption>Figure 3 – Principle of the bearing measurement with two transducers. Original schematic drawing.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="absolute-position">4. From relative to absolute position</h3>
+
+                    <p>Range and bearing are measured relative to the transceiver, which moves with the ship. To obtain the position in a map reference such as WGS84 or UTM, the USBL must be combined with a GNSS receiver and a gyrocompass, which compensates for the orientation of the vessel at the instant the reply is detected <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</p>
+
+                    <figure>
+                        <img src="images/usbl-absolute.svg" alt="Block diagram: USBL, GNSS and gyro or motion sensor feed a computation, with calibration, to give the absolute position">
+                        <figcaption>Figure 4 – Inputs needed to place the target in an absolute reference. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <p>A calibration is required to estimate how the transceiver is installed relative to the ship’s sensors, called the installation misalignment <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>. Some manufacturers supply pre-calibrated systems in which the transceiver and the gyro or motion sensor share one housing, which shortens the setup and reduces the calibration work <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a><a class="cite" href="../references/references-positioning.html#ref-exail-prod">(Exail, USBL solutions)</a>. See <a href="../calibrations/calibrations.html">Calibrations</a> and <a href="../ins/ins.html">INS</a> for more.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="accuracy-range">5. Accuracy and operating range</h3>
+
+                    <p>The accuracy of a USBL is proportional to the distance. It is usually expressed as a percentage of the slant range: from about 1–2% for basic equipment down to 0.06% for the best systems <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>. For a target 1,000 m away, that is roughly 10–20 m at 1–2% and about 0.6 m at 0.06%.</p>
+
+                    <p>The positioning precision depends mostly on the bearing, especially at long range. A larger antenna improves the bearing precision, and so does a higher signal frequency <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>. Greater vertical spacing between transducers widens the acoustic coverage, which allows true horizontal tracking <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</p>
+
+                    <p>Operating range depends on the model. The examples below are published by two manufacturers and are only a guide:</p>
+
+                    <table class="table-text">
+                        <thead>
+                            <tr><th>Example system</th><th>Published operating range</th><th>Source</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Sonardyne Micro-Ranger 2</td><td>up to 995 m</td><td><a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a></td></tr>
+                            <tr><td>Sonardyne Mini-Ranger 2</td><td>up to 4,000 m</td><td><a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a></td></tr>
+                            <tr><td>Sonardyne Ranger 2</td><td>up to 11,000 m</td><td><a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a></td></tr>
+                            <tr><td>Exail Gaps M7</td><td>4,000 m / 7,000 m (two configurations)</td><td><a class="cite" href="../references/references-positioning.html#ref-exail-prod">(Exail, USBL solutions)</a></td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="applications">6. Applications</h3>
+
+                    <ul>
+                        <li>Tracking ROVs, AUVs and divers <a class="cite" href="../references/references-positioning.html#ref-sonardyne">(Sonardyne)</a><a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                        <li>Position reference for vessels in dynamic positioning (DP) <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                        <li>Placement of subsea structures, and inspection, maintenance and repair (IMR) <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                        <li>Calibration of an LBL transponder array <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</li>
+                        <li>UXO surveys <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>, as in the <a href="../../../projects/uxo/uxo.html">UXO Clearance &amp; Removal</a> project.</li>
+                    </ul>
+
+                    <p>When sub-decimetre accuracy is needed in deep water, LBL solutions are more suitable than USBL <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">7. Summary</h3>
+
+                    <ul>
+                        <li>A USBL finds a target from one place: <strong>range</strong> from travel time and <strong>bearing</strong> from phase differences across a compact array.</li>
+                        <li>The <strong>transducer</strong> is the converting component; the <strong>transceiver</strong> (ship) starts the exchange; the <strong>transponder</strong> (water) answers.</li>
+                        <li>GNSS, a gyrocompass and a calibration turn the relative position into an absolute one.</li>
+                        <li>Accuracy is a percentage of the slant range, so it worsens as the target gets farther away.</li>
+                    </ul>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="../positioning-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

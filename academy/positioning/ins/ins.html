@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INS | Acoustic Positioning | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">ACOUSTIC POSITIONING</span>
+                <h1>INS</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Acoustic Positioning topics">
+                <a class="topic-tab" href="../usbl/usbl.html">USBL</a>
+                <a class="topic-tab" href="../lbl/lbl.html">LBL</a>
+                <a class="topic-tab current" href="ins.html" aria-current="page">INS</a>
+                <a class="topic-tab" href="../calibrations/calibrations.html">Calibrations</a>
+                <a class="topic-tab" href="../references/references-positioning.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Acoustic Positioning › INS</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#inside">2. Inside an INS</a></li>
+                    <li><a href="#drift">3. The drift problem</a></li>
+                    <li><a href="#aiding">4. Aiding sensors and the Kalman filter</a></li>
+                    <li><a href="#acoustic">5. Acoustic aiding: USBL and LBL</a></li>
+                    <li><a href="#examples">6. Example systems</a></li>
+                    <li><a href="#applications">7. Applications</a></li>
+                    <li><a href="#summary">8. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Inertial Navigation System (INS)</h2>
+                <p class="topic-sub">Navigating between acoustic fixes</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+                    <p>An <strong>Inertial Navigation System (INS)</strong> combines accelerometers and gyroscopes to compute, in real time, the position and trajectory of a vehicle without any external reference <a class="cite" href="../references/references-positioning.html#ref-kongsberg-resilient">(Kongsberg, Resilient navigation)</a>. Sonardyne describes it as self-contained and robust, with very good short-term accuracy <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>. This makes it the natural partner of <a href="../usbl/usbl.html">USBL</a> and <a href="../lbl/lbl.html">LBL</a>: the acoustic systems give absolute positions at a low rate, and the INS fills the gaps with a smooth, continuous solution.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="inside">2. Inside an INS</h3>
+                    <p>The core of an INS is the <strong>IMU</strong> (inertial measurement unit). It measures orientation and acceleration <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>. In the usual arrangement it has three gyroscopes, which measure rotation, and three accelerometers, which measure acceleration along three axes (general knowledge, not taken from the manufacturer pages cited here).</p>
+                    <p>Gyroscope technology varies with the manufacturer. Exail builds its subsea INS on fibre optic gyroscopes <a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a> and Sonardyne uses ring laser gyroscopes <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>.</p>
+                    <figure>
+                        <img src="images/ins-principle.svg" alt="Block diagram: gyroscopes give orientation, accelerometers rotated into the map frame and integrated twice give position">
+                        <figcaption>Figure 1 – Principle of an INS. Gyroscopes give the orientation; accelerations are rotated into the map frame and integrated twice to give velocity and position. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <p>The processing steps in Figure 1 are the standard strapdown principle, summarised here from general knowledge: the rotation rates are integrated to obtain the orientation, the accelerations are rotated into a map frame using that orientation, and two integrations convert acceleration into velocity and then position. The output includes position, true heading, attitude, speed, depth and heave <a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="drift">3. The drift problem</h3>
+                    <p>Each integration accumulates the small errors of the sensors. Kongsberg notes that the IMU error accumulates when there is no other sensor input <a class="cite" href="../references/references-positioning.html#ref-kongsberg-resilient">(Kongsberg, Resilient navigation)</a>, and Sonardyne says that an INS is accurate in the short term but drifts over time unless it is aided <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>. Figure 2 illustrates the idea.</p>
+                    <figure>
+                        <img src="images/ins-drift.svg" alt="Chart of position error against time: an unaided INS error keeps growing and an aided INS error is reset by position updates">
+                        <figcaption>Figure 2 – Illustration of the drift of an unaided INS compared with an aided one. The curves are schematic and do not represent any specific instrument. Original drawing.</figcaption>
+                    </figure>
+
+                    <p>Aiding sensors limit this drift. Kongsberg states that its HAIN compares its inertial positions with acoustic positions and that the deviations feed a Kalman filter, which limits the drift <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hain">(Kongsberg, HAIN Subsea 7000)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="aiding">4. Aiding sensors and the Kalman filter</h3>
+                    <p>Aiding is done by a <strong>Kalman filter</strong>, an algorithm that compares the INS estimate with the measurements of other sensors and corrects the errors. Typical inputs are:</p>
+                    <ul>
+                        <li><strong>DVL (Doppler velocity log).</strong> It measures the velocity of the vehicle relative to the seabed <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>. Exail reports that tight coupling with DVLs improves accuracy and reduces drift <a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a>.</li>
+                        <li><strong>Pressure sensor.</strong> It gives the depth <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>.</li>
+                        <li><strong>Acoustic positioning.</strong> USBL or LBL ranges and positions, see the next chapter.</li>
+                        <li><strong>GNSS.</strong> It is useful at the surface, where its signals are available (general knowledge).</li>
+                    </ul>
+                    <figure>
+                        <img src="images/ins-aiding.svg" alt="Block diagram: IMU, DVL, pressure sensor, USBL or LBL and GNSS feed a Kalman filter that outputs the navigation solution">
+                        <figcaption>Figure 3 – Sensors aiding an INS through a Kalman filter. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <p>Sonardyne’s SPRINT-Nav combines the INS, a DVL and a pressure sensor in one housing, with a tightly coupled algorithm <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>. Its AHRS (attitude and heading) and INS algorithms run at the same time, so the INS can be initialised instantly <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="acoustic">5. Acoustic aiding: USBL and LBL</h3>
+                    <p>Acoustic positioning corrects the INS with an absolute reference. Kongsberg’s HAIN integrates DVL, sound velocity, pressure and LBL data, and can be aided from SSBL (USBL) or sparse LBL ranges <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hain">(Kongsberg, HAIN Subsea 7000)</a>. Sonardyne’s SPRINT supports aiding from USBL, depth, DVL, LBL and GNSS <a class="cite" href="../references/references-positioning.html#ref-sonardyne-sprint">(Sonardyne, SPRINT datasheet)</a>, and the datasheet reports a precision improvement of 3 to 4.5 times when it is aided by USBL or LBL <a class="cite" href="../references/references-positioning.html#ref-sonardyne-sprint">(Sonardyne, SPRINT datasheet)</a>.</p>
+                    <p>In the opposite direction, the INS makes the acoustic system better. With <a href="../lbl/lbl.html#sparse">sparse LBL</a> each single range can update the INS, so far fewer transponders are needed <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>. And a USBL also needs a gyro or motion sensor to place the target in an absolute reference; some manufacturers integrate it with the transceiver <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>. See <a href="../usbl/usbl.html#absolute-position">From relative to absolute position</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="examples">6. Example systems</h3>
+                    <p>The table lists published figures of a few systems as examples. Specifications depend on the configuration and change over time; check the current datasheets.</p>
+                    <table class="table-text">
+                        <thead><tr><th>System</th><th>Published figures</th><th>Source</th></tr></thead>
+                        <tbody>
+                            <tr><td>Kongsberg HAIN Subsea 7000</td><td>Rated to 7,000 m depth; aided by DVL, sound velocity, pressure, SSBL and LBL</td><td><a class="cite" href="../references/references-positioning.html#ref-kongsberg-hain">(Kongsberg, HAIN Subsea 7000)</a></td></tr>
+                            <tr><td>Sonardyne SPRINT 300 / 500 / 700</td><td>Heading 0.05° / 0.04° / 0.02° (secant latitude); typical DVL-aided survey accuracy 0.05% / 0.03% / 0.02%</td><td><a class="cite" href="../references/references-positioning.html#ref-sonardyne-sprint">(Sonardyne, SPRINT datasheet)</a></td></tr>
+                            <tr><td>Exail Rovins Nano</td><td>Heading 0.15°; DVL-aided 0.2% of travelled distance (CEP50)</td><td><a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a></td></tr>
+                            <tr><td>Exail Rovins</td><td>Heading 0.07°; DVL-aided 0.1% of travelled distance (CEP50)</td><td><a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a></td></tr>
+                            <tr><td>Exail Phins Subsea</td><td>Heading 0.025°; DVL-aided 0.05% of travelled distance (CEP50); navigation to 6,000 m</td><td><a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a></td></tr>
+                        </tbody>
+                    </table>
+                    <p>Exail states that more than 80% of subsea vehicles in the Energy and Geoscience markets use its INS <a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="applications">7. Applications</h3>
+                    <ul>
+                        <li>Navigation of ROVs, AUVs and USVs <a class="cite" href="../references/references-positioning.html#ref-sonardyne-hybrid">(Sonardyne, hybrid navigation)</a>.</li>
+                        <li>Continuous positioning between acoustic updates, for example in pipeline and cable surveys, see <a href="../../../projects/auv/auv.html">AUV</a> and <a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a>.</li>
+                        <li>Range-aided navigation with sparse LBL <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>.</li>
+                        <li>Post-processing of the navigation: Exail offers the Delph INS software for this <a class="cite" href="../references/references-positioning.html#ref-exail-ins">(Exail, subsea INS)</a>.</li>
+                    </ul>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">8. Summary</h3>
+                    <ul>
+                        <li>An <strong>INS</strong> integrates <strong>gyroscope</strong> and <strong>accelerometer</strong> data to track position without external references.</li>
+                        <li>Its short-term accuracy is excellent, but the error <strong>drifts</strong> with time.</li>
+                        <li>A <strong>Kalman filter</strong> combines it with <strong>DVL</strong>, depth and <strong>USBL/LBL</strong> to keep the error bounded.</li>
+                        <li>Acoustic systems provide the absolute reference; the INS provides the continuous, smooth solution.</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="../../../nav.js"></script>
+</body>
+</html>

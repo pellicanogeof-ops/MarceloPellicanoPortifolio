@@ -11,6 +11,7 @@
     --border-color: #e9ecef;
     --font-heading: 'Montserrat', sans-serif;
     --font-body: 'Roboto', sans-serif;
+    --header-h: 100px;            /* height of the sticky header (used by Academy / Projects pages) */
 }
 
 * {
@@ -52,11 +53,11 @@ a {
     align-items: center;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 1rem 2rem;
+    padding: .75rem 2rem;
 }
 
 .logo {
-    height: 50px;
+    height: 76px;
     width: auto;
     display: block;
 }
@@ -136,7 +137,7 @@ h2 {
         transform: translate(-50%, -50%);
         width: 650px;
         height: 650px;
-        background-image: url('logo1.png');
+        background-image: url('pictures/logo1.png');
         background-repeat: no-repeat;
         background-position: center;
         background-size: contain;
@@ -152,7 +153,6 @@ h2 {
     z-index: 1;
 }
 
-/* Modern Pill-Badge Style for Hero Label */
 .hero-label {
     font-family: var(--font-heading);
     display: inline-block;
@@ -197,6 +197,7 @@ h2 {
     font-weight: 600;
     letter-spacing: 0.5px;
     transition: all 0.3s ease;
+    display: inline-block;
 }
 
 .button-primary {
@@ -243,6 +244,14 @@ h2 {
     border: 4px solid var(--secondary-color);
 }
 
+.about-text p {
+    margin-bottom: 1.2rem;
+}
+
+    .about-text p:last-child {
+        margin-bottom: 0;
+    }
+
 .highlight-item {
     padding: 1.5rem;
     border-left: 4px solid var(--secondary-color);
@@ -256,6 +265,38 @@ h2 {
         font-size: 1.1rem;
         color: var(--primary-color);
     }
+
+/* =====================================================
+   ACADEMY PORTAL CARD
+====================================================== */
+.academy-portal-card {
+    background: var(--bg-white);
+    padding: 2.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.academy-tag {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.academy-portal-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.academy-portal-card p {
+    margin-bottom: 1rem;
+}
 
 /* =====================================================
    SERVICES SECTION
@@ -315,6 +356,14 @@ h2 {
         transform: translateY(-5px);
         box-shadow: 0 10px 20px rgba(0,0,0,0.08);
     }
+
+.project-card-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
 
 .project-image {
     width: 100%;
@@ -377,3 +426,84 @@ h2 {
     padding: 2rem;
     font-size: 0.9rem;
 }
+
+@media (max-width: 700px) {
+    .logo { height: 56px; }
+}
+
+/* =====================================================
+   ACADEMY DROPDOWN MENU (header)
+====================================================== */
+.nav-links .has-submenu { position: relative; }
+
+.nav-links .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;                       /* opens under Academy, towards the left */
+    padding-top: .9rem;             /* invisible bridge so the menu stays open while the mouse moves down */
+    z-index: 1100;
+}
+.nav-links .has-submenu:focus-within .submenu,
+.nav-links .has-submenu.open .submenu { display: block; }
+@media (hover: hover) and (min-width: 901px) {
+    .nav-links .has-submenu:hover .submenu { display: block; }
+}
+
+.submenu-panel {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(170px, 1fr));
+    gap: 2rem;
+    min-width: 640px;
+    padding: 1.5rem 1.75rem;
+    background: var(--bg-white);
+    border-top: 3px solid var(--secondary-color);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.15);
+}
+.submenu-title {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+    margin-bottom: .6rem;
+}
+.submenu-col ul { list-style: none; display: block; }
+.nav-links .submenu a {
+    display: block;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: .92rem;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--text-dark);
+    padding: .3rem 0;
+    border-bottom: 0;
+}
+.nav-links .submenu a:hover { color: var(--primary-color); border-bottom: 0; }
+
+@media (max-width: 900px) {
+    .nav-links .submenu { position: static; padding-top: .5rem; }
+    .submenu-panel { grid-template-columns: 1fr; gap: 1rem; min-width: 0; box-shadow: none; border: 1px solid var(--border-color); }
+}
+
+/* Services / Projects dropdowns: single-column panels */
+@media (min-width: 901px) {
+    .submenu-panel-single { grid-template-columns: 1fr; min-width: 270px; gap: 0; }
+}
+
+/* Service cards on the home page are links */
+a.card-link { display: block; color: inherit; text-decoration: none; }
+.card-more { display: inline-block; margin-top: .8rem; font-weight: 600; font-size: .9rem; color: var(--primary-color); }
+a.card-link:hover .card-more { text-decoration: underline; }
+
+/* Geophysics card: photos sliding under the text */
+.card-slider { margin-top: 1rem; height: 150px; overflow: hidden; border-radius: 6px; }
+.card-slider-track { display: flex; height: 100%; }
+.card-slider-track img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; }
+
+/* GIS card: video preview (plays on hover) */
+.card-video { display: block; width: 100%; height: 150px; object-fit: cover; margin-top: 1rem; border-radius: 6px; background: #111; }

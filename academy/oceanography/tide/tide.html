@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tide | Oceanography Methods | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="tide-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">OCEANOGRAPHY METHODS</span>
+                <h1>Tide</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Oceanography Methods topics">
+                <a class="topic-tab" href="../svp/svp.html">SVP</a>
+                <a class="topic-tab current" href="tide.html" aria-current="page">Tide</a>
+                <a class="topic-tab" href="../references/references-oceanography.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Oceanography Methods › Tide</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#causes">2. What causes the tide</a></li>
+                    <li><a href="#references">3. Geodetic and tidal references</a></li>
+                    <li><a href="#measuring">4. Ways to obtain the tide</a></li>
+                    <li><a href="#gauges">5. Tide gauges</a></li>
+                    <li><a href="#predicted">6. Predicted tides</a></li>
+                    <li><a href="#gnss">7. GNSS tide</a></li>
+                    <li><a href="#comparison">8. Comparison</a></li>
+                    <li><a href="#summary">9. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Tide – GNSS and Predicted</h2>
+                <p class="topic-sub">Vertical references and the ways to obtain the tide</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+                    <p>A bathymetric survey measures depth from the sea surface, but the sea surface moves up and down all the time. To produce a chart, every sounding must be tied to the same vertical reference. The correction for this is called the <strong>tide</strong>. Two common ways to obtain it are <strong>predicted</strong> tides and <strong>GNSS</strong> tides; both are described below, after the references they depend on.</p>
+                    <p class="ref-note">Statements marked “(general knowledge)” are not taken from the cited sources; everything else carries a citation.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="causes">2. What causes the tide</h3>
+                    <p>Tides are driven by the gravitational pull of the Moon and the Sun, combined with their orbits and the rotation of the Earth. The Moon is the main driver, with roughly twice the influence of the Sun <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</p>
+                    <ul>
+                        <li><strong>Spring tides</strong> occur about every two weeks, around new and full moon, when the Earth, Moon and Sun line up. They give the highest high tides and the lowest low tides <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</li>
+                        <li><strong>Neap tides</strong> occur around the first and third quarter, when the Moon and the Sun are at right angles and their effects partly cancel, giving smaller tidal ranges <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</li>
+                        <li>The <strong>range</strong> depends strongly on location: up to about 10 m at Liverpool, up to 16 m in the Bay of Fundy and less than 1 m a day in the Mediterranean <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</li>
+                    </ul>
+                    <p>Tide times move about 50 minutes later each day, and tides never repeat exactly <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>. Actual sea levels can also differ from the predictions because of air pressure, wind and storm surges <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="references">3. Geodetic and tidal references</h3>
+                    <p>A tide height only has meaning relative to a reference. Figure 1 shows the surfaces involved.</p>
+                    <figure>
+                        <div id="tide-sim"></div>
+                        <noscript><img src="images/vertical-references.svg" alt="Side view with vessel, sea surface, mean sea level or geoid, chart datum, reference ellipsoid and seabed, with the vertical distances h, N, T and D"></noscript>
+                        <figcaption>Figure 1 – Vertical references used in a survey. The distances are not to scale; the geoid is only approximately mean sea level. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <ul>
+                        <li><strong>Ellipsoid.</strong> A mathematical model of the Earth. GNSS gives positions as latitude, longitude and height above the ellipsoid; GPS uses WGS 84 <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>.</li>
+                        <li><strong>Geoid.</strong> A surface defined by the gravity field of the Earth. The distance from the ellipsoid to the geoid is the geoid undulation <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>, the <em>N</em> of Figure 1, given by a geoid or separation model. This is not the same as the instantaneous sea surface.</li>
+                        <li><strong>Orthometric height.</strong> A height that follows the plumb line, such as NAVD 88; it is not a tidal datum and must not be used as mean sea level <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a><a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a>.</li>
+                        <li><strong>Tidal datums.</strong> Surfaces defined from observed water levels, as the average over a period. NOAA computes them relative to local mean sea level, using a 19-year equivalent average <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>.</li>
+                    </ul>
+                    <table class="table-text">
+                        <thead><tr><th>Datum</th><th>Definition (NOAA)</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>MLLW</strong></td><td>Mean Lower Low Water: average of the lower low water of each tidal day. It is the reference for NOAA tide predictions and nautical charts <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a></td></tr>
+                            <tr><td><strong>MLW</strong></td><td>Mean Low Water: average of all low waters <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a></td></tr>
+                            <tr><td><strong>MSL</strong></td><td>Mean Sea Level: average of all hourly water heights <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a></td></tr>
+                            <tr><td><strong>MHW / MHHW</strong></td><td>Mean High Water / Mean Higher High Water <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a></td></tr>
+                            <tr><td><strong>LAT</strong></td><td>Lowest Astronomical Tide: the lowest predicted tide expected at a station over a 40-year period <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a></td></tr>
+                            <tr><td><strong>HAT</strong></td><td>Highest Astronomical Tide, over the same period <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a></td></tr>
+                        </tbody>
+                    </table>
+                    <p>There is no single global mean sea level: the local value depends on the geoid model used <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>. The chart datum changes with the country and with the client, so always confirm which one the survey must use. The values above are NOAA definitions; other agencies may define them differently.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="measuring">4. Ways to obtain the tide</h3>
+                    <p>The tide can be obtained in three ways, shown in Figure 2.</p>
+                    <figure>
+                        <img src="images/tide-methods.svg" alt="Three panels: tide gauge at a pier, predicted tide curve and GNSS antenna on a vessel">
+                        <figcaption>Figure 2 – Tide gauge, predicted tide and GNSS. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <p>In every case the goal is the depth below the chart datum. In a simplified form (general knowledge):</p>
+                    <div class="equation">Depth below datum = depth below the transducer + height of the transducer above the datum</div>
+                    <p>The height of the transducer above the datum is the part that changes with the tide. With a gauge or a prediction it is the tide height <em>T</em> of Figure 1, plus the draft. With GNSS it is calculated from the ellipsoid height <em>h</em> of the antenna, the vertical offset from the antenna to the transducer, and the separation between the ellipsoid and the chart datum. Heave, squat and the attitude of the vessel are left out of this simplified form.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="gauges">5. Tide gauges</h3>
+                    <p>A tide gauge, also called a water level recorder, measures the height of the water at a fixed place. NOC describes two main approaches <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>:</p>
+                    <ul>
+                        <li><strong>In-water:</strong> a tide staff read by an observer, or a seabed pressure sensor that converts the weight of the water column into a height <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</li>
+                        <li><strong>Land-based:</strong> historically float gauges with a pen on a rotating chart; modern gauges use radar or acoustic sensors that time a pulse bouncing off the water <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</li>
+                    </ul>
+                    <p>NOAA’s newer system is acoustic: an audio signal is sent down a sounding tube and the time of the reflection from the water surface gives the level <a class="cite" href="../references/references-oceanography.html#ref-noaa-gauges">(NOAA, how tides are measured)</a>. The tube sits inside a protective well, and stations are often mounted on piers with a solar cell and a satellite transmitter. Readings are taken every six minutes and normally sent every hour through GOES satellites <a class="cite" href="../references/references-oceanography.html#ref-noaa-gauges">(NOAA, how tides are measured)</a>. The UK National Tide Gauge Network records sea level at 42 locations <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>.</p>
+                    <p>The gauge result is tied to the datum through benchmarks near the station (general knowledge). For survey use the gauge should be close to the work area, because the tide changes with distance along the coast (general knowledge).</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="predicted">6. Predicted tides</h3>
+                    <p>The astronomical movements of the Moon and the Sun are well understood, so tide heights can be calculated years ahead. The National Oceanography Centre produces tide tables many years in advance <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>. NOAA’s tide predictions are referenced to MLLW <a class="cite" href="../references/references-oceanography.html#ref-noaa-datums">(NOAA, tidal datums)</a>.</p>
+                    <p>A predicted tide needs no instrument on site, which makes it a common choice for planning and for work without a gauge. Its limit is that it only contains the astronomical part of the tide: air pressure, wind and storm surges can make the real sea level differ from it <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a>. For high-accuracy work, a prediction should be checked against measured levels (general knowledge).</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="gnss">7. GNSS tide</h3>
+                    <p>With GNSS the survey vessel measures its own height. The positions are held in a three-dimensional geodetic frame, and the heights are then transformed into tidal or non-tidal datums. NOAA calls this an <strong>ellipsoidally referenced survey</strong> (ERS) and uses it to maximise the efficiency, accuracy and flexibility of its hydrographic operations <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>.</p>
+                    <p>This transformation needs the ellipsoid-to-geoid relation, <em>N</em> in Figure 1, and the relation between the geoid and the tidal datum <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>. Because there is no single mean sea level, the model for the area of the survey has to be known <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a>.</p>
+                    <ul>
+                        <li>The antenna height is corrected for the vessel motion (roll, pitch and heave) and for the offsets to the transducer (general knowledge).</li>
+                        <li>Real-time or post-processed GNSS corrections are used to reach the vertical accuracy required (general knowledge).</li>
+                    </ul>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="comparison">8. Comparison</h3>
+                    <table class="table-text">
+                        <thead><tr><th></th><th>Tide gauge</th><th>Predicted</th><th>GNSS</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>What it gives</strong></td><td>Observed water level at one place <a class="cite" href="../references/references-oceanography.html#ref-noaa-gauges">(NOAA, how tides are measured)</a></td><td>Astronomical tide from tables <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a></td><td>Height of the vessel above the ellipsoid <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a></td></tr>
+                            <tr><td><strong>Weather effects</strong></td><td>Included <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a></td><td>Not included <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a></td><td>Included, because the vessel follows the real water surface (general knowledge)</td></tr>
+                            <tr><td><strong>Needs</strong></td><td>A gauge near the work area (general knowledge)</td><td>A station and a tide table <a class="cite" href="../references/references-oceanography.html#ref-noc-tides">(NOC, tides explained)</a></td><td>A separation model and GNSS corrections <a class="cite" href="../references/references-oceanography.html#ref-noaa-ers">(NOAA, ellipsoidally referenced surveys)</a></td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">9. Summary</h3>
+                    <ul>
+                        <li>Depths are only comparable when they are tied to the same <strong>datum</strong>.</li>
+                        <li>The <strong>ellipsoid</strong> is used by GNSS, the <strong>geoid</strong> follows gravity, and <strong>tidal datums</strong> (MLLW, LAT…) come from observed water levels.</li>
+                        <li>The tide can be <strong>measured</strong> by a gauge, <strong>predicted</strong> from tables, or obtained with <strong>GNSS</strong> on the vessel.</li>
+                        <li>Predictions leave out weather effects; GNSS needs a good separation model.</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="tide-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

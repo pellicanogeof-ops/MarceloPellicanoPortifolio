@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seismic | Marine Geophysical Methods | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="seismic-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">MARINE GEOPHYSICAL METHODS</span>
+                <h1>Seismic</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Marine Geophysical Methods topics">
+                <a class="topic-tab" href="../bathymetry/bathymetry.html">Bathymetry</a>
+                <a class="topic-tab" href="../sonography/sonography.html">Sonography</a>
+                <a class="topic-tab current" href="seismic.html" aria-current="page">Seismic</a>
+                <a class="topic-tab" href="../magnetic/magnetic.html">Magnetic</a>
+                <a class="topic-tab" href="../references/references-geophysics.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Marine Geophysical Methods › Seismic</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#single-multi">2. Single-channel and multichannel</a></li>
+                    <li><a href="#sources">3. Sources: chirp, boomer, sparker, air gun</a></li>
+                    <li><a href="#eboss">4. eBOSS: Buried Object Scanning Sonar</a></li>
+                    <li><a href="#summary">5. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Seismic</h2>
+                <p class="topic-sub">Single-channel, multichannel, seismic sources and the eBOSS buried object sonar</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+                    <p>In marine seismic reflection, a source sends a strong acoustic pulse into the water. Part of the energy is reflected at each boundary between sediment or rock layers, and hydrophones record the returning echoes. The travel time of each echo is used to map the layers below the seabed <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</p>
+                    <p>Seismic systems differ mainly in two choices: <strong>how the echoes are recorded</strong> (one channel or many) and <strong>which source is used</strong> (chirp, boomer, sparker or air gun). The source sets the frequency, and the frequency sets the balance between resolution and penetration. Conventional single- and multichannel seismic use much stronger signals at lower frequencies than sub-bottom profilers, so they penetrate deeper but with lower resolution <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</p>
+                    <table class="table-text">
+                        <thead><tr><th>System</th><th>Frequency</th><th>Penetration</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Sub-bottom profiler</strong> (chirp, boomer)</td><td>1–10 kHz</td><td>10–60 m</td></tr>
+                            <tr><td><strong>Single-channel seismic</strong></td><td>0.05–1 kHz</td><td>10–500 m</td></tr>
+                            <tr><td><strong>Multichannel seismic</strong></td><td>0.01–0.2 kHz</td><td>10–10,000 m</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="figure-note">General specifications from <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</p>
+                    <p>This text first compares single-channel and multichannel acquisition, with an interactive simulation, then describes the four sources, and finally the EdgeTech eBOSS, a sonar made to find buried objects.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="single-multi">2. Single-channel and multichannel seismic</h3>
+                    <p>The core difference is how many receiver channels record each shot, and therefore how much can be learned from the data.</p>
+
+                    <h4 id="single-channel">Single-channel seismic</h4>
+                    <p>A very short streamer with one recording channel is towed close to the source. Because the receiver is almost at the source, the record is close to a <em>zero-offset</em> trace. A small offset always remains, because the source energy could damage the streamer if it were closer <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>. The traces of successive shots are plotted side by side to form a section, and this plotting is done in real time, so a first picture of the stratigraphy is available during the survey <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</p>
+
+                    <h4 id="multichannel">Multichannel seismic</h4>
+                    <p>A longer streamer carries many channels, each at a different offset from the source, and offsets increase regularly along the cable <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>. Common streamers have 16 to 96 channels <a class="cite" href="../references/references-geophysics.html#ref-appliedacoustics-scs-mcs">(Applied Acoustics, single vs multi channel)</a>. After every shot, all channels are recorded and form a <em>shot gather</em>. Today modern marine data are acquired this way, with 2D (one streamer) or 3D (several streamers) acquisition <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</p>
+
+                    <table class="table-text">
+                        <thead><tr><th></th><th>Single-channel</th><th>Multichannel</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Receivers</strong></td><td>One channel, close to the source</td><td>Many channels (for example 24) at increasing offsets</td></tr>
+                            <tr><td><strong>Data per shot</strong></td><td>One trace</td><td>A shot gather with one trace per channel</td></tr>
+                            <tr><td><strong>Offset</strong></td><td>Near zero</td><td>From near to far</td></tr>
+                            <tr><td><strong>Display during survey</strong></td><td>Section in real time</td><td>Gathers; section only after processing</td></tr>
+                            <tr><td><strong>Velocity information</strong></td><td>No</td><td>Yes, from velocity analysis</td></tr>
+                            <tr><td><strong>Noise suppression</strong></td><td>Limited</td><td>Stacking and multiple attenuation</td></tr>
+                            <tr><td><strong>Processing and cost</strong></td><td>Low</td><td>Higher</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="figure-note">Based on <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a> and <a class="cite" href="../references/references-geophysics.html#ref-appliedacoustics-scs-mcs">(Applied Acoustics, single vs multi channel)</a>.</p>
+
+                    <figure>
+                        <img src="images/single-vs-multichannel.svg" alt="Schematic of single-channel acquisition (one receiver next to the source, producing a zero-offset section) and multichannel acquisition (several receivers at increasing offsets, producing a shot gather with a reflection hyperbola)">
+                        <figcaption>Figure 1 – Schematic of (A) single-channel and (B) multichannel acquisition. In single-channel the traces of successive shots form a zero-offset section; in multichannel each shot gives a gather whose reflection arrival forms a hyperbola. Original schematic, concept after Dondurur (2018), not to scale.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <div id="seismic-sim"></div>
+                        <noscript><img src="images/seismic-single-multi.svg" alt="Left: a single source and one hydrophone group. Right: a source and a streamer with several channels recording the same reflection point"></noscript>
+                        <figcaption>Figure 2 – Interactive simulation of seismic sources and of single-channel and multichannel acquisition. Click the source to send a wave through the water and the layers, and watch the hydrophones record it. Simplified 2-D acoustic model with illustrative values; each source is shown at its own typical scale.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="sources">3. Seismic sources: chirp, boomer, sparker and air gun</h3>
+                    <p>The source decides the frequency band. A high frequency gives a short wavelet and therefore a finer vertical resolution, but it is absorbed faster in the sediments, so it penetrates less. A low frequency does the opposite <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>. The four common sources cover the range from kilohertz to a few tens of hertz.</p>
+                    <ul>
+                        <li><strong>Chirp.</strong> It sends a frequency-modulated sweep generated by a computer, so the source signature is known. The reflections are cross-correlated with this signature, which produces a short Klauder wavelet with better resolution and signal-to-noise ratio. Chirp systems usually work at 2–7 kHz, with a penetration commonly limited to about 60 m and a theoretical vertical resolution of about 12.5 cm for 2–7 kHz <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                        <li><strong>Boomer.</strong> A capacitor stores energy and discharges it through a flat coil, which flexes a plate and produces a stable pulse of about 1–6 kHz. The pulse is short, has no side lobes and does not oscillate, so the resolution is high. Boomers are towed on a catamaran or a tow-fish <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                        <li><strong>Sparker.</strong> A discharge of several thousand volts into the water produces an impulsive signal. Modern multitip arrays give a narrow wavelet with a wide spectrum, roughly 50–2000 Hz, and penetration from a few tens of metres to about 500 m. It is the most common single-channel source and is also used with short 24- to 48-channel streamers <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                        <li><strong>Air gun.</strong> It releases compressed air into the water and is the standard source of conventional marine seismic. The dominant frequency is around 60 Hz and the signal can penetrate up to about 10 km. Its main drawback is the bubble oscillation that follows the pulse, which is reduced by tuning arrays of guns with different volumes. Arrays are towed at 4–10 m depth, while a single gun can be used for shallow high-resolution work <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                    </ul>
+                    <table class="table-text">
+                        <thead><tr><th>Source</th><th>Typical frequency</th><th>Penetration</th><th>Typical use</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Chirp</strong></td><td>2–7 kHz (1–10 kHz)</td><td>Up to about 60 m</td><td>Very shallow stratigraphy, pipeline and cable inspection</td></tr>
+                            <tr><td><strong>Boomer</strong></td><td>About 1–6 kHz</td><td>Shallow sediments</td><td>High-resolution shallow profiles</td></tr>
+                            <tr><td><strong>Sparker</strong></td><td>50–2000 Hz</td><td>Tens of m to about 500 m</td><td>Single-channel and short multichannel site surveys</td></tr>
+                            <tr><td><strong>Air gun</strong></td><td>About 10–200 Hz (dominant near 60 Hz)</td><td>Up to about 10 km</td><td>Multichannel exploration and deep structure</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="figure-note">Values from <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>. In the book, chirp and boomer belong to the sub-bottom profiler family, and sparker and air gun to conventional seismic sources.</p>
+                                        <figure>
+                        <img src="images/seismic-source-frequencies.svg" alt="Bar chart on a logarithmic frequency axis: air gun about 10–200 Hz, sparker 50–2000 Hz, boomer about 1–6 kHz, chirp 1–10 kHz">
+                        <figcaption>Figure 3 – Typical frequency bands of the four sources on a logarithmic scale, after Dondurur (2018).</figcaption>
+                    </figure>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="eboss">4. eBOSS: Buried Object Scanning Sonar</h3>
+                    <p>The <strong>eBOSS</strong> (EdgeTech Buried Object Sonar System) is a sub-bottom sonar made to detect, locate, classify and identify buried and partially proud objects. It was originally developed for the detection of unexploded ordnance (UXO) and is part of EdgeTech’s Full Spectrum CHIRP sub-bottom line <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>.</p>
+                    <h4>Theory</h4>
+                    <ul>
+                        <li><strong>Low frequency.</strong> It images with broadband sound from 5 to 25 kHz, sent by two hemispherical projectors. Low frequencies are used because they penetrate the sediment <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>.</li>
+                        <li><strong>Receivers.</strong> Enhanced PVDF receivers and Full Spectrum CHIRP support the imaging below the seabed <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>.</li>
+                        <li><strong>Synthetic aperture.</strong> Post-processing uses synthetic aperture sonar (SAS) processing and beamforming to render 3D images of buried objects <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>. The principle is the one described in <a href="../sonography/sonography.html#synthetic-aperture">Synthetic Aperture Sonar</a>: pings along the track are combined to build a larger aperture.</li>
+                        <li><strong>Real time and post-processing.</strong> Real-time output supports general survey work, and the post-processing produces the 3D imagery <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>.</li>
+                    </ul>
+                    <figure>
+                        <img src="images/eboss-concept.svg" alt="A towed vehicle sending low-frequency sound into the sediment to image a buried object">
+                        <figcaption>Figure 4 – Concept of the eBOSS: low-frequency sound penetrating the sediment. Original schematic drawing, not to scale.</figcaption>
+                    </figure>
+
+                    <table class="table-text">
+                        <thead><tr><th>Parameter</th><th>Published value <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a></th></tr></thead>
+                        <tbody>
+                            <tr><td>Frequency</td><td>5–25 kHz broadband</td></tr>
+                            <tr><td>Projectors</td><td>Two hemispherical</td></tr>
+                            <tr><td>Penetration</td><td>3 to 10+ m, depending on the sediment</td></tr>
+                            <tr><td>Swath</td><td>About 20 to 60 m, depending on the height above the bottom</td></tr>
+                            <tr><td>Maximum speed</td><td>4 knots</td></tr>
+                            <tr><td>Platforms</td><td>Towed vehicles (MacArtney FOCUS 3, Eiva ScanFish), ROVs, AUVs and ASVs</td></tr>
+                        </tbody>
+                    </table>
+                    <p>The product page does not give a resolution figure.</p>
+                    <h4>Applications</h4>
+                    <ul>
+                        <li>Buried UXO and mine countermeasure surveys, including non-ferrous targets <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>. See the <a href="../../../projects/uxo/uxo.html">UXO Clearance &amp; Removal</a> project.</li>
+                        <li>Buried pipeline and cable tracking, and direct measurement of the depth of burial <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>. See <a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a>.</li>
+                        <li>Critical underwater infrastructure and route surveys <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>.</li>
+                        <li>Environmental, geological and archaeological surveys <a class="cite" href="../references/references-geophysics.html#ref-edgetech-eboss">(EdgeTech, eBOSS)</a>.</li>
+                    </ul>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">5. Summary</h3>
+                    <ul>
+                        <li><strong>Single-channel:</strong> one channel close to the source, one trace per shot, a real-time section, simple and cheap, but no velocity information <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                        <li><strong>Multichannel:</strong> many channels at increasing offsets, a shot gather per shot, velocity analysis and stacking, a much better signal-to-noise ratio, and more processing and cost <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                        <li><strong>Sources:</strong> the chirp (2–7 kHz) and boomer (1–6 kHz) give the finest resolution in the first tens of metres, the sparker (50–2000 Hz) covers up to a few hundred metres, and the air gun (about 60 Hz) reaches kilometres <a class="cite" href="../references/references-geophysics.html#ref-dondurur-2018">(Dondurur, 2018)</a>.</li>
+                        <li>The <strong>eBOSS</strong> uses low-frequency sound (5–25 kHz) and synthetic aperture processing to produce 3D images of buried objects, with 3 to 10+ m of penetration in the sediment.</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="seismic-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

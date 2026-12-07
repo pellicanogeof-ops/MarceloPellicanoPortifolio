@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LBL | Acoustic Positioning | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="../positioning-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">ACOUSTIC POSITIONING</span>
+                <h1>LBL</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Acoustic Positioning topics">
+                <a class="topic-tab" href="../usbl/usbl.html">USBL</a>
+                <a class="topic-tab current" href="lbl.html" aria-current="page">LBL</a>
+                <a class="topic-tab" href="../ins/ins.html">INS</a>
+                <a class="topic-tab" href="../calibrations/calibrations.html">Calibrations</a>
+                <a class="topic-tab" href="../references/references-positioning.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Acoustic Positioning › LBL</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#components">2. Transceiver and transponders</a></li>
+                    <li><a href="#how-it-works">3. How an LBL works</a></li>
+                    <li><a href="#calibration">4. Array calibration</a></li>
+                    <li><a href="#accuracy">5. Accuracy and sound velocity</a></li>
+                    <li><a href="#sparse">6. Sparse LBL and range-aiding</a></li>
+                    <li><a href="#lbl-vs-usbl">7. LBL compared with USBL</a></li>
+                    <li><a href="#applications">8. Applications</a></li>
+                    <li><a href="#summary">9. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Long Baseline (LBL)</h2>
+                <p class="topic-sub">Acoustic positioning from transponders fixed on the seabed</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+                    <p>In a <strong>Long Baseline (LBL)</strong> system the acoustic reference points are <em>transponders fixed on the seabed</em>, usually hundreds or thousands of metres apart <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>. A vehicle, or a vessel, measures the distance to each of them and, because their positions are known, calculates where it is. Sonardyne compares this with GNSS: the receiver ranges to satellites with known positions, and an LBL system ranges to transponders with known positions <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>.</p>
+                    <p>The “baseline” is the distance between the reference points. In <a href="../usbl/usbl.html">USBL</a> it is a few centimetres, because all the receiving elements sit in one head under the ship. In LBL it is very long, and that is the origin of the name. A consequence is that the precision of an LBL does not depend on the water depth, since the array is fixed on the seabed <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="components">2. Transceiver and transponders</h3>
+                    <p>The same instruments seen in the USBL text appear here, but the <strong>roles are swapped</strong>, and this is the usual source of confusion (see <a href="../usbl/usbl.html#transducer-transponder">Transducer, transceiver and transponder</a>).</p>
+                    <ul>
+                        <li><strong>Transducer.</strong> It is only the component that converts electrical signals into sound and the reverse. It is found inside both the transceiver and the transponders, and it is never the name of a complete unit.</li>
+                        <li><strong>Transceiver.</strong> It is the unit that <em>interrogates</em>: it transmits the pulse and listens to the replies. It is installed on the vehicle (ROV or AUV), or on the vessel, and it interrogates the transponders <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>. Examples are the Sonardyne ROVNav 6+ on the ROV <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a> and the Exail Ramses <a class="cite" href="../references/references-positioning.html#ref-exail-lbl-solutions">(Exail, LBL solutions)</a>. Kongsberg uses a vessel-mounted transducer for the vessel case, and a cPAP transceiver when the vehicle has to be positioned <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>.</li>
+                        <li><strong>Transponders (the “beacons”).</strong> They are the autonomous units that <em>answer</em>, powered by alkaline or lithium batteries, placed on the seabed on a tripod or on a mooring line with a dead weight <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>. Each one replies with its own unique code, so the transceiver knows which transponder is answering <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>. Examples are the Sonardyne Compatt 6+ <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a> and the Exail Canopus <a class="cite" href="../references/references-positioning.html#ref-exail-lbl-solutions">(Exail, LBL solutions)</a>.</li>
+                    </ul>
+                    <div class="callout"><strong>Which one is the “beacon”?</strong> The word <em>beacon</em> is the general name for the transponder, the unit that answers. It does not change from one system to the other; what changes is <em>where it is</em>. In a USBL the beacon is on the vehicle, and the transceiver is under the ship. In an LBL the beacons are fixed on the seabed, and the transceiver is on the vehicle. The manufacturers use the words with some freedom (for example, “transponder” in the product names above), so this is the common usage and not a strict standard (general knowledge).</div>
+                    <table class="table-text">
+                        <thead><tr><th></th><th>USBL</th><th>LBL</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Transceiver (interrogates)</strong></td><td>Head under the ship</td><td>On the vehicle (or on the vessel)</td></tr>
+                            <tr><td><strong>Transponder / beacon (answers)</strong></td><td>One, on the vehicle, ROV, AUV or diver</td><td>Several, fixed on the seabed</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Classic LBL uses typically four to six transponders <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>, and Sonardyne describes a classic LBL as having at least six <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>. The exact number depends on the manufacturer, the site and the redundancy wanted.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="how-it-works">3. How an LBL works</h3>
+
+                    <figure>
+                        <div id="lbl-sim"></div>
+                        <noscript><img src="images/lbl-system.svg" alt="Vehicle in mid-water ranging to four transponders on the seabed"></noscript>
+                        <figcaption>Figure 1 – Interactive LBL system. The vehicle measures the ranges R1 to R6 to transponders at known positions on the seabed. Change the array size, the water depth and the position of the vehicle to see how the two-way time of each transponder gives the position. Pseudo-3D drawing, not to scale.</figcaption>
+                    </figure>
+
+                    <ol class="steps">
+                        <li><strong>Interrogation.</strong> The transceiver transmits an acoustic pulse <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>.</li>
+                        <li><strong>Reply.</strong> Each transponder answers with its unique code <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>.</li>
+                        <li><strong>Range.</strong> The two-way travel time is measured and converted into a distance, using a sound velocity probe measurement <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>.</li>
+                        <li><strong>Position.</strong> With more than three transponders, the position is obtained by triangulation, in the same way as with GNSS <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>.</li>
+                    </ol>
+                    <p>As in the <a href="../usbl/usbl.html#how-it-works">USBL</a>, the measured time covers a round trip, so the range is half of the distance travelled by the sound:</p>
+                    <div class="equation">Range (m) = ( sound velocity × travel time ) / 2</div>
+                    <p>This is the general principle; the exact processing, including the fixed reply delay of each transponder, depends on the manufacturer.</p>
+                    <p>Each range alone only says that the vehicle lies on a sphere around one transponder. Figure 2 shows the result in plan view: the intersection of the spheres gives the position. Theoretically a minimum of three ranges plus the depth is needed; in practice at least four are used, and five or more are better because they allow redundancy and the rejection of bad measurements <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>.</p>
+                    <figure>
+                        <img src="images/lbl-ranges.svg" alt="Plan view with three circles around three transponders intersecting at the vehicle">
+                        <figcaption>Figure 2 – Plan view. Each range puts the vehicle on a circle (a sphere in three dimensions) around its transponder; the circles intersect at the vehicle position. Original schematic drawing.</figcaption>
+                    </figure>
+
+                </section>
+
+                <section class="chapter">
+                    <h3 id="calibration">4. Array calibration</h3>
+                    <p>The transponder positions must be known before the array can be used. Kongsberg states that the array has to be calibrated before positioning, and that the calibration determines the transponder positions in a local geographical frame <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. It is normally done once, after the deployment <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. Two techniques are described:</p>
+                    <ul>
+                        <li><strong>Baseline measurements.</strong> The transponders measure the distances between each other through acoustic telemetry <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>.</li>
+                        <li><strong>Runtime calibration.</strong> The transponder positions are estimated using SSBL (USBL) positions of the transponders <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. The <a href="../usbl/usbl.html#applications">USBL</a> text lists this use of USBL as well.</li>
+                    </ul>
+                    <p>Kongsberg gives an example of an LBL calibration with 7 transponders and a result of 0.03 m RMS <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. For a wider view of calibration procedures see <a href="../calibrations/calibrations.html">Calibrations</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="accuracy">5. Accuracy and sound velocity</h3>
+                    <p>Because the range comes from time multiplied by sound velocity, the sound velocity is the most critical input. It depends on temperature, salinity and pressure, and an error in it affects all the measurements <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>. For this reason sound velocity sensors are used together with the array, and Sonardyne notes that its Compatt transponders carry them <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>. How the sound velocity is measured and used is explained in <a href="../../oceanography/svp/svp.html">SVP</a>.</p>
+                    <p>Kongsberg lists three factors that set the LBL accuracy: the geometry of the array, sound velocity errors and the signal-to-noise ratio <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. It quotes range accuracies down to a few centimetres and ROV or vessel positions within a few decimetres <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. Ray bending, the curving of the sound path through water layers, is compensated with the sound velocity profile <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>.</p>
+                    <div class="callout">
+                        <strong>Important:</strong> a USBL error grows with the slant range, but an LBL accuracy is mainly set by the array geometry <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. This is why LBL is chosen when high accuracy is needed in deep water <a class="cite" href="../references/references-positioning.html#ref-exail-kc">(Exail, Knowledge Center)</a>.
+                    </div>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="sparse">6. Sparse LBL and range-aiding</h3>
+                    <p>A classic LBL needs several simultaneous ranges and many transponders. <strong>Sparse LBL</strong>, also called <strong>range-aiding</strong>, combines a few transponders with an <a href="../ins/ins.html">INS</a>. Each single range is passed to the INS, which keeps estimating the position between measurements with a Kalman filter that also uses the DVL, depth, USBL and the inertial sensors <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>. Exail explains that, compared with the classic approach, each range can help compute a new position instead of requiring at least three simultaneous ranges <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>.</p>
+                    <p>The result is a smaller array with similar or better performance <a class="cite" href="../references/references-positioning.html#ref-exail-lbl">(Exail, LBL)</a>. Sonardyne also presents sparse LBL as a hybrid of LBL and INS that uses the minimum number of transponders <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>. Kongsberg describes its HAIN INS being aided by sparse LBL ranges, with a cPAP transceiver measuring ranges to cNODE transponders at known points on the seabed <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hain">(Kongsberg, HAIN Subsea 7000)</a>. Exail reports a deepwater project in which 56 Canopus transponders were paired with Rovins inertial navigation systems for range-aided LBL, with decimetric accuracy, as described by the supplier <a class="cite" href="../references/references-positioning.html#ref-exail-news">(Exail, news)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="lbl-vs-usbl">7. LBL compared with USBL</h3>
+
+                    <figure>
+                        <img src="images/usbl-vs-lbl.svg" alt="Two panels: USBL with one reference under the ship and LBL with several transponders on the seabed">
+                        <figcaption>Figure 3 – USBL and LBL side by side. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <table class="table-text">
+                        <thead><tr><th></th><th>USBL</th><th>LBL</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Reference points</strong></td><td>One head under the vessel</td><td>Several transponders on the seabed</td></tr>
+                            <tr><td><strong>Measures</strong></td><td>Range and bearing</td><td>Ranges only</td></tr>
+                            <tr><td><strong>Accuracy</strong></td><td>Proportional to slant range <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a></td><td>Depends on array geometry <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a></td></tr>
+                            <tr><td><strong>Setup</strong></td><td>Simpler, no seabed array</td><td>More complex, needs more transponders and a calibrated array <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a></td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="applications">8. Applications</h3>
+                    <ul>
+                        <li>Subsea structure installation, metrology and pipeline positioning or monitoring <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>.</li>
+                        <li>Navigation of ROVs, AUVs and towfish <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>, and deepwater nodal positioning <a class="cite" href="../references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>.</li>
+                        <li>Position reference for vessels in dynamic positioning, survey, construction and box-in <a class="cite" href="../references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>.</li>
+                        <li>Large deepwater energy projects, for example the Exail range-aided LBL deliveries for Brazil and Angola <a class="cite" href="../references/references-positioning.html#ref-exail-news">(Exail, news)</a>.</li>
+                    </ul>
+                    <p>For related work see the <a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a> and <a href="../../../projects/cable-lay/cable-lay.html">Cable Lay</a> projects, where precise positioning matters.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">9. Summary</h3>
+                    <ul>
+                        <li>An <strong>LBL</strong> positions a vehicle from <strong>ranges</strong> to several transponders fixed on the seabed.</li>
+                        <li>The array must be <strong>calibrated</strong> first, and the <strong>sound velocity</strong> must be well known.</li>
+                        <li>Accuracy depends on the <strong>array geometry</strong>, not on the water depth.</li>
+                        <li><strong>Sparse LBL</strong> uses few transponders together with an INS.</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="../positioning-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

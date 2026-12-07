@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVP | Oceanography Methods | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="svp-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">OCEANOGRAPHY METHODS</span>
+                <h1>SVP</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Oceanography Methods topics">
+                <a class="topic-tab current" href="svp.html" aria-current="page">SVP</a>
+                <a class="topic-tab" href="../tide/tide.html">Tide</a>
+                <a class="topic-tab" href="../references/references-oceanography.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Oceanography Methods › SVP</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#profile">2. What a sound velocity profile looks like</a></li>
+                    <li><a href="#measuring">3. How the sound velocity is measured</a></li>
+                    <li><a href="#mbes">4. Effect on multibeam (MBES)</a></li>
+                    <li><a href="#positioning">5. Effect on acoustic positioning</a></li>
+                    <li><a href="#summary">6. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Sound Velocity Profile (SVP)</h2>
+                <p class="topic-sub">The importance of SVP casts in acoustic methods</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+                    <p>Every acoustic method in this section works by measuring a <em>time</em> and converting it into a <em>distance</em>. The conversion uses the speed of sound in the water, which in seawater is close to 1,500 m/s but is not constant. It depends on temperature, salinity and pressure <a class="cite" href="../../positioning/references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>; Valeport points to temperature and pressure (or density) as the main factors, and notes that they can vary considerably with location <a class="cite" href="../references/references-oceanography.html#ref-valeport-news">(Valeport, speed of sound)</a>.</p>
+                    <p class="ref-note">Statements marked “(general knowledge)” are not taken from the cited sources; everything else carries a citation.</p>
+                    <p>The <strong>sound velocity profile (SVP)</strong> is the record of how the sound velocity changes with depth. It is measured with a <em>cast</em>: an instrument is lowered through the water column and records the velocity at each depth. The cast is needed by the <a href="../../geophysics/bathymetry/bathymetry.html">multibeam echosounder</a>, by <a href="../../positioning/usbl/usbl.html">USBL</a> and by <a href="../../positioning/lbl/lbl.html">LBL</a>. Without it the time can be measured perfectly and the position or depth will still be wrong.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="profile">2. What a sound velocity profile looks like</h3>
+                    <p>The shape of the profile is set by the water layers. Figure 1 is a schematic drawing of a typical open-ocean case (general knowledge).</p>
+                    <figure>
+                        <div id="svp-profile-sim"></div>
+                        <noscript><img src="images/svp-profile.svg" alt="Schematic sound velocity profile with surface layer, thermocline, minimum velocity and deep layer"></noscript>
+                        <figcaption>Figure 1 – Interactive sound velocity profile for a Tropic and a Pole case. The sound velocity is calculated with the Mackenzie nine-term equation <a class="cite" href="../references/references-oceanography.html#ref-mackenzie-1981">(Mackenzie, 1981)</a> from schematic temperature and salinity profiles; the values are illustrative, not a real cast, and real profiles change with location, season and time of day. Drag the dot to read the depth and the velocity.</figcaption>
+                    </figure>
+                    <p>The velocity follows from temperature, salinity and depth through an empirical equation, such as the nine-term equation of Mackenzie, valid for temperatures from −2 to 30 °C, salinities from 25 to 40 and depths down to 8,000 m <a class="cite" href="../references/references-oceanography.html#ref-mackenzie-1981">(Mackenzie, 1981)</a>. Compare the two cases in the figure: in the <strong>Tropic</strong> the warm surface gives a high velocity that falls through the thermocline to a minimum and then rises again with pressure; near the <strong>Pole</strong> the cold surface water gives the lowest velocity at the top, and the velocity mostly increases with depth (general knowledge).</p>
+
+                    <ul>
+                        <li>In the <strong>surface layer</strong> the velocity depends on the weather and on the sun heating the water, so it can change from one hour to the next.</li>
+                        <li>In the <strong>thermocline</strong> the temperature falls quickly with depth, and the velocity falls with it.</li>
+                        <li>In the <strong>deep layer</strong> the temperature is nearly constant and the increasing pressure makes the velocity rise again.</li>
+                    </ul>
+                    <p>In shallow water, rivers and estuaries the profile can be very different, with fresh water above salt water and strong layering. This is why a profile must be measured on site and not assumed.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="measuring">3. How the sound velocity is measured</h3>
+                    <p>Teledyne Valeport, one of the manufacturers of these instruments, groups them as profilers, point sensors and sensors for underwater vehicles <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a>:</p>
+                    <table class="table-text">
+                        <thead><tr><th>Type</th><th>Examples</th><th>Use</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Profilers</strong> (sound velocity, temperature, pressure; some also conductivity)</td><td>SWiFT SVP, MIDAS SVP, MIDAS SVX2, rapidPro SVT</td><td>Casts through the water column from a vessel <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a></td></tr>
+                            <tr><td><strong>Point sensors</strong></td><td>miniSVS, ultraSV OEM</td><td>Measuring the velocity at one place, for example at the transducer <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a><a class="cite" href="../references/references-oceanography.html#ref-valeport-news">(Valeport, speed of sound)</a></td></tr>
+                            <tr><td><strong>Vehicle units</strong></td><td>uvSVX, UV-SVP</td><td>Measuring sound velocity, temperature and pressure on AUVs, ROVs and ASVs <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a></td></tr>
+                        </tbody>
+                    </table>
+                    <p>These sensors use a <strong>time of flight</strong> principle: they send a short sound pulse across a fixed, known distance and measure how long it takes <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a>. Dividing the distance by the time gives the velocity directly. The profilers add temperature and pressure sensors <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a>, and the pressure gives the depth of each reading.</p>
+                    <h4 id="probe-principle">The measuring principle: a fixed distance and a changing time</h4>
+                    <p>Inside the sensor the acoustic path is short and rigid, so its length L is known and does not change. Only the travel time changes, because the water is faster or slower. Two arrangements are common:</p>
+                    <ul>
+                        <li><strong>One transducer and a reflector.</strong> The Valeport miniSVS is built from a ceramic transducer, a signal reflector and spacer rods that set the path length <a class="cite" href="../references/references-oceanography.html#ref-valeport-minisvs">(Valeport, miniSVS manual)</a>. A single pulse goes to the reflector and comes back, so the velocity is c = 2 L / t <a class="cite" href="../references/references-oceanography.html#ref-valeport-minisvs">(Valeport, miniSVS manual)</a>.</li>
+                        <li><strong>Two transducers facing each other (sing-around).</strong> One transducer transmits and the other receives over the fixed distance, and each received pulse starts the next one. The repetition rate is then proportional to the sound velocity, f = c / L <a class="cite" href="../references/references-oceanography.html#ref-patent-singaround">(US Patent 3,715,709)</a>.</li>
+                    </ul>
+                    <figure>
+                        <img src="images/svp-probe-principle.svg" alt="Two designs of sound velocity sensor: a transducer and a reflector at a fixed distance, and two transducers facing each other, with travel times in colder and warmer water">
+                        <figcaption>Figure 2 – How a sound velocity sensor measures: the distance L is fixed and the travel time (or the pulse rate) changes with the water. The numbers (L = 0.10 m, 1480 and 1540 m/s) are examples calculated for this drawing. Original schematic drawing.</figcaption>
+                    </figure>
+                    <p>The timing must be very fine. With L = 0.10 m, the round trip takes about 133 µs at 1500 m/s, so a precision of 0.002 m/s corresponds to a time resolution of roughly 0.2 ns (my own arithmetic, not a manufacturer figure). Valeport states that each measurement uses a single pulse over a known distance, which makes it independent of the calculation errors of CTD instruments, which obtain the velocity indirectly from temperature, conductivity and pressure <a class="cite" href="../references/references-oceanography.html#ref-valeport-minisvs">(Valeport, miniSVS manual)</a>.</p>
+                    <p>Valeport quotes a total error budget of ±0.02 m/s, a precision of ±0.002 m/s and an operating range of 1,375 to 1,900 m/s <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a>. These are manufacturer figures, not independently verified. The MIDAS SVP and MIDAS CTD are rated to 6,000 m <a class="cite" href="../references/references-oceanography.html#ref-valeport">(Valeport, sound velocity)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="mbes">4. Effect on multibeam (MBES)</h3>
+                    <p>A multibeam sends beams at many angles. Because the sound velocity changes with depth, the oblique beams are refracted, that is, they bend on their way down, as Figure 3 shows. IHR describes this as the cause of significant and systematic biases in the soundings, which produce terrain distortion <a class="cite" href="../references/references-oceanography.html#ref-ihr-svp">(IHR, SVP inversion)</a>.</p>
+                    <figure>
+                        <img src="images/svp-refraction.svg" alt="A ray bending through layers of different sound velocity compared with the straight ray assumed">
+                        <figcaption>Figure 3 – A refracted ray and the straight ray assumed when the profile does not match the water. The sounding is placed in the wrong position and at the wrong depth. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <p>The processing software traces each beam through the SVP to find where it ends. If the profile used is different from the real one, the outer beams are the most affected, because they travel a longer oblique path through the layers. On a flat seabed the result is a curved swath, as in Figure 4. IHR calls the two cases <em>concave</em> and <em>convex</em> (in the field they are often called a smile and a frown) <a class="cite" href="../references/references-oceanography.html#ref-ihr-svp">(IHR, SVP inversion)</a>. It reports concave distortion when the surface sound speed is lower than at depth, and convex in the opposite case <a class="cite" href="../references/references-oceanography.html#ref-ihr-svp">(IHR, SVP inversion)</a>.</p>
+                    <figure>
+                        <img src="images/svp-distortion.svg" alt="Two panels showing a flat seabed appearing curved upward (smile) or downward (frown)">
+                        <figcaption>Figure 4 – Concave and convex distortion of a flat seabed. Exaggerated schematic drawing.</figcaption>
+                    </figure>
+
+                    <div class="callout">
+                        <strong>How to spot it:</strong> when two adjacent swaths are both distorted, a ridge or a groove appears along the track, which signals that the SVP used for that area is wrong <a class="cite" href="../references/references-oceanography.html#ref-ihr-svp">(IHR, SVP inversion)</a>.
+                    </div>
+                    <p>A second sound velocity measurement is made at the transducer face. It sets the beam angles at the start of the ray, so an error there also distorts the swath (general knowledge).</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="positioning">5. Effect on acoustic positioning</h3>
+                    <p>In <a href="../../positioning/usbl/usbl.html">USBL</a> and <a href="../../positioning/lbl/lbl.html">LBL</a> the range comes from the same relation used in the echo sounder:</p>
+                    <div class="equation">Range = ( sound velocity × travel time ) / 2</div>
+                    <p>A wrong sound velocity therefore gives a proportional range error. As a simple example, if the velocity used is 1 m/s too high, out of about 1,500 m/s, every range is about 0.07% too long: roughly 0.7 m at 1,000 m of slant range. This is my own arithmetic from the formula, not a figure from the manufacturers.</p>
+                    <ul>
+                        <li>Sonardyne states that sound velocity is the most critical input of an LBL system, and that an error affects all the measurements <a class="cite" href="../../positioning/references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>.</li>
+                        <li>Kongsberg gives the same warning for its HiPAP: a sound velocity error of 1 m/s gives a systematic error that is zero at the centre of the array. For this reason the runtime calibration is best done at the array centre <a class="cite" href="../../positioning/references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>.</li>
+                        <li>Kongsberg also compensates for ray bending using the sound velocity profile <a class="cite" href="../../positioning/references/references-positioning.html#ref-kongsberg-hipap">(Kongsberg, HiPAP)</a>. The effect is the same as in Figure 3: the bent path changes both the angle and the distance of the target, and the effect grows with the slant range (general knowledge).</li>
+                    </ul>
+                    <p>For this reason sound velocity sensors are placed on the seabed transponders <a class="cite" href="../../positioning/references/references-positioning.html#ref-sonardyne-lbl">(Sonardyne, LBL)</a>, and a cast is normally needed when calibrating a system (general knowledge), see <a href="../../positioning/calibrations/calibrations.html">Calibrations</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">6. Summary</h3>
+                    <ul>
+                        <li>All acoustic methods convert time into distance with the <strong>sound velocity</strong>, which changes with depth.</li>
+                        <li>The <strong>SVP cast</strong> measures this change; it is made with time-of-flight profilers, plus point sensors at the transducer.</li>
+                        <li>In MBES a wrong SVP bends the swath into a <strong>smile or frown</strong> and leaves ridges between lines.</li>
+                        <li>In USBL and LBL a wrong velocity gives <strong>range errors</strong> proportional to the distance.</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="svp-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonography | Marine Geophysical Methods | Academy</title>
+    <link rel="icon" type="image/png" href="../../../logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style.css">
+    <link rel="stylesheet" href="../../academy.css">
+    <link rel="stylesheet" href="sonography-sim.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="../../../index.html#home">
+                    <img src="../../../logo.png" alt="Company Logo" class="logo">
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="nav-links">
+                    <li><a href="../../../index.html#home">Home</a></li>
+                    <li><a href="../../../index.html#about">About</a></li>
+                    <li class="has-submenu">
+                        <a href="../../../academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="../../../academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="../../../academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="../../../academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="../../../academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="../../../academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="../../../academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="../../../academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="../../../academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="../../../academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="../../../academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="../../../academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="../../../academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="../../../services/hydrography/hydrography.html">Hydrography</a></li><li><a href="../../../services/geophysics/geophysics.html">Geophysics</a></li><li><a href="../../../services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="../../../services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="../../../index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="../../../projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="../../../projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="../../../projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="../../../projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
+                    <li><a href="../../../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-hero">
+            <div class="hero-content">
+                <span class="hero-label">MARINE GEOPHYSICAL METHODS</span>
+                <h1>Sonography</h1>
+            </div>
+        </section>
+
+        <div class="topic-bar">
+            <nav class="topic-tabs" aria-label="Marine Geophysical Methods topics">
+                <a class="topic-tab" href="../bathymetry/bathymetry.html">Bathymetry</a>
+                <a class="topic-tab current" href="sonography.html" aria-current="page">Sonography</a>
+                <a class="topic-tab" href="../seismic/seismic.html">Seismic</a>
+                <a class="topic-tab" href="../magnetic/magnetic.html">Magnetic</a>
+                <a class="topic-tab" href="../references/references-geophysics.html">References</a>
+            </nav>
+        </div>
+
+        <p class="breadcrumb"><a href="../../academy.html">Academy</a> › Marine Geophysical Methods › Sonography</p>
+
+        <div class="topic-layout">
+            <nav class="toc" aria-label="On this page">
+                <p class="toc-title">On this page</p>
+                <ol>
+                    <li><a href="#introduction">1. Introduction</a></li>
+                    <li><a href="#side-scan">2. Side Scan Sonar: how it works</a></li>
+                    <li><a href="#reading">3. Reading a side scan image</a></li>
+                    <li><a href="#frequency">4. Frequency, range and resolution</a></li>
+                    <li><a href="#synthetic-aperture">5. Synthetic Aperture Sonar</a></li>
+                    <li><a href="#comparison">6. SSS and SAS compared</a></li>
+                    <li><a href="#summary">7. Summary</a></li>
+                </ol>
+            </nav>
+
+            <article class="article">
+                <h2>Sonography Systems</h2>
+                <p class="topic-sub">Side Scan Sonar (SSS) and Synthetic Aperture Sonar (SAS)</p>
+
+                <section class="chapter">
+                    <h3 id="introduction">1. Introduction</h3>
+                    <p>Most people that usually work with that don’t know that Sonar is an acronym for Sound Navigation and Ranging. This is exactly the principle of Side Scan Sonars (SSS). On the other hand, Synthetic Aperture Sonar (SAS) first patented in late 60’s but only in the past 10 years were matured and spread as a powerful tool revealing impressive results.</p>
+                    <p>Both systems build a picture of the seabed from the <em>strength</em> of the sound that comes back to the sonar, not from the depth. For this reason a side scan cannot measure depth and is usually paired with a single-beam or <a href="../bathymetry/bathymetry.html">multibeam</a> echosounder to complete the map <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="side-scan">2. Side Scan Sonar: how it works</h3>
+                    <p>A side scan sonar is an active sonar: it sends acoustic pulses and records the echoes <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>. The transducers are usually carried on a towfish, a towed platform, or on the hull of a vessel or vehicle <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>. A dual-channel towfish has one transducer on each side, port and starboard <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>. Each side emits a beam that is wide in the vertical plane (about 40°) and very narrow in the horizontal direction (about 1°) <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>; the figures are those quoted by ScienceDirect, and the narrow direction is the one along the track (general knowledge). The result is a fan, like the beam of a flashlight, that sweeps a thin strip of seabed on each side <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>.</p>
+                    <figure>
+                        <img src="images/sss-geometry.svg" alt="Cross-section showing a towfish, port and starboard beams, nadir gap, slant range, ground range, an object and its shadow">
+                        <figcaption>Figure 1 – Side scan geometry. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <ol class="steps">
+                        <li><strong>Ping.</strong> The transducer sends a pulse to both sides of the track.</li>
+                        <li><strong>Echoes.</strong> The pulse reaches the nearest seabed first and then the farther seabed. The time between the pulse and each echo gives the distance, and the strength of the echo is also measured <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>.</li>
+                        <li><strong>One line per ping.</strong> The echoes of one ping form one line of the image. As the towfish moves, the successive lines build the picture (general knowledge).</li>
+                    </ol>
+                    <p>Surveys run in straight lines at constant speed <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>.</p>
+
+                    <h4 id="frequency-range">Frequency and range</h4>
+                    <p>The frequency sets a compromise between how far the sonar sees and how much detail it shows: the maximum range falls as the frequency rises <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>. The wavelength follows from λ = c / f, with c the sound speed (about 1500 m/s in sea water).</p>
+                    <table class="table-text">
+                        <thead><tr><th>Class</th><th>Frequency</th><th>Wavelength</th><th>Range per side</th><th>Altitude (10–20% of range)</th><th>Typical use</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Short range</strong></td><td>about 250–1000 kHz</td><td>6 – 1.5 mm</td><td>up to roughly 250 m</td><td>25 – 50 m at 250 m</td><td>Shallow shelves <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a></td></tr>
+                            <tr><td><strong>Medium range</strong></td><td>about 50–250 kHz</td><td>30 – 6 mm</td><td>up to roughly 1 km</td><td>100 – 200 m at 1 km</td><td>Slopes and deeper water <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a></td></tr>
+                            <tr><td><strong>Long range</strong></td><td>about 10 kHz</td><td>150 mm</td><td>up to about 20 km</td><td>–</td><td>Low-resolution reconnaissance <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a></td></tr>
+                        </tbody>
+                    </table>
+                    <p class="figure-note">Frequency classes and ranges from <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>; wavelengths calculated with c = 1500 m/s; altitudes calculated from the 10–20% rule below. NOAA gives the same idea: 50 to 100 kHz covers large areas at low resolution, and 500 kHz to 1 MHz covers smaller areas in much greater detail <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>.</p>
+
+                    <h4 id="slant-range">Slant range and towfish altitude</h4>
+                    <p>The sonar measures the time of the echo, so every distance is first a <strong>slant range</strong> R<sub>s</sub>, along the sound path from the fish to the seabed. The horizontal distance on the seabed is the <strong>ground range</strong> R<sub>g</sub>. With the fish at a height h above a flat seabed, Pythagoras gives <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>:</p>
+                    <ul>
+                        <li><strong>R<sub>s</sub> = √(h² + R<sub>g</sub>²)</strong> and <strong>R<sub>g</sub> = √(R<sub>s</sub>² − h²)</strong></li>
+                        <li>The slant range is calculated from the time: <strong>R<sub>s</sub> = c × t / 2</strong>, where t is the two-way travel time.</li>
+                        <li>The first seabed return arrives at R<sub>s</sub> = h, so the water column under the fish appears as the nadir gap.</li>
+                    </ul>
+                    <p><strong>Example.</strong> With the fish at h = 15 m and a range setting of 100 m, the ground range at the far edge is √(100² − 15²) ≈ 98.9 m, and the altitude is 15% of the range, inside the 10–20% rule <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>. The echo from the far edge takes t = 2 × 100 / 1500 ≈ 0.13 s, so the sonar cannot ping faster than about 7.5 times per second (general knowledge, simple geometry). At 2 m/s the fish moves about 27 cm between pings, which is one of the limits of the along-track resolution.</p>
+                    <p>If the fish is flown too low, the sound reaches the seabed at a very small angle and a large part of the image is lost to shadows and weak returns. If it is flown too high, shadows become short and the objects are harder to detect (general knowledge); the 10–20% guideline is the compromise. Use the tool below to try your own values.</p>
+                    <figure>
+                        <div id="sonar-geometry-sim"></div>
+                        <figcaption>Figure 2 – Interactive tool: frequency, range setting, altitude, sound speed and speed over ground. Simple flat-seabed geometry, for illustration; the typical ranges of the frequency classes come from the table above.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="reading">3. Reading a side scan image</h3>
+                    <ul>
+                        <li><strong>Backscatter.</strong> The energy that returns to the sonar is called backscatter, and it depends on seabed roughness, grain size and composition <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>. Hard objects that protrude from the bottom return strong echoes, while soft surfaces such as mud and sand return weaker ones <a class="cite" href="../references/references-geophysics.html#ref-noaa-sidescan">(NOAA, side scan)</a>. The image is normally a grey scale of 256 tones (8 bit), and high backscatter usually plots dark, but palettes vary <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>.</li>
+                        <li><strong>Nadir gap.</strong> Very little energy goes straight down, so a blank zone appears between the transmit pulse and the first seabed return <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>.</li>
+                        <li><strong>Slant range.</strong> The ranges are measured along the slant path from the transducer, and a slant-range correction converts them into horizontal distances <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>.</li>
+                        <li><strong>Shadow.</strong> Positive relief blocks the sound and leaves a shadow behind the object, with no signal. The length of the shadow is used to estimate the height of the target <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>.</li>
+                    </ul>
+                    <figure>
+                        <img src="images/sss-shadow.svg" alt="Similar triangles used to estimate object height from its shadow length">
+                        <figcaption>Figure 3 – Object height from the shadow. Original schematic drawing.</figcaption>
+                    </figure>
+
+                    <p>With the notation of Figure 3, similar triangles give the exposed height of an object such as a pipeline as <strong>H = S × h / (R + S)</strong>, where S is the shadow length, h the height of the transducer above the seabed and R the horizontal distance to the object <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>. The formula is simple geometry, and it assumes a flat seabed behind the object.</p>
+                    <p>Adjacent survey lines overlap, by about 10% of the range, and they are merged into a mosaic <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="frequency">4. Frequency, range and resolution</h3>
+                    <p>The frequency sets a compromise between how far the sonar sees and how much detail it shows (see the table in section 2): the maximum range falls as the frequency rises <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>.</p>
+                    
+                                        <p>The across-track resolution depends on the beam width, the frequency and the pulse length, and the along-track resolution depends on the ping rate and the survey speed <a class="cite" href="../references/references-geophysics.html#ref-sciencedirect-sss">(ScienceDirect, sidescan sonar)</a>. In a conventional side scan the along-track resolution also depends on the beam width, which gets wider in distance and limits the detail at long range. This is the problem that synthetic aperture solves.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="synthetic-aperture">5. Synthetic Aperture Sonar</h3>
+                    <p>The only difference between traditional sonar and synthetic aperture is the construction of the aperture (or array). The principle of SAS is to combine successive pings coherently along a known track to increase the azimuth (along-track) resolution.</p>
+
+                    <p>The length limit of a physical array – this means that to achieve better along-track resolution, for example 17mm at 100m. Mathematically, we need to have a 30 m physically rigid array, that’s impossible. The solution is to synthetically create arrays from motion in those 30 m preserving the directivity and the phase parameters.</p>
+
+                    <h4>Elements and array size</h4>
+                    <p>An <strong>element</strong> is a single transducer. In the ApertureLab example it is 33 mm long and works at 300 kHz, where the wavelength in sea water is 5 mm, so its beam is about 8.6° wide (θ ≈ λ / D). One element measures range well, but it cannot tell the direction of the echo <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</p>
+                    <p>Several elements side by side form an <strong>array</strong> of length <strong>L = N × D</strong>, and the beamwidth becomes approximately <strong>θ ≈ λ / L</strong>. The beam gets narrow because the array is long, not because it has many elements: halving the beamwidth requires doubling the length. The extra elements mostly suppress ambiguities and improve the signal-to-noise ratio <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. The footprint on the seabed at range R is therefore R × λ / L, and it grows with the range.</p>
+                    <figure>
+                        <img src="images/sas-concept.svg" alt="A vehicle with a sonar array of N elements of length D, the beam footprint on the seabed and the pulse positions along the track that form the synthetic aperture">
+                        <figcaption>Figure 4 – Concept of synthetic aperture sonar: an array of N elements illuminates a footprint on the seabed, and the pings at successive positions along the track are summed to form a longer, synthetic array. Original schematic, not to scale.</figcaption>
+                    </figure>
+                    <figure>
+                        <div id="sonar-beam-sim"></div>
+                        <figcaption>Figure 5 – Interactive tool: number of elements, element length, frequency and range against the beamwidth and the footprint. The element and array patterns are those of a uniform line array; values are for illustration and follow the formulas above.</figcaption>
+                    </figure>
+                    <h4>The limit of a real aperture</h4>
+                    <p>For a real aperture the along-track resolution is set by geometry: the length of the array compared with the wavelength, and it degrades in proportion to the range. It does not change with more transmit power or better receivers <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. The resolution is approximately <strong>δ = R × λ / L</strong>, with R the range, λ the wavelength and L the array length <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</p>
+                    <ul>
+                        <li>A single element of 33 mm at 300 kHz (λ = 5 mm) has a beamwidth of about 8.6°, or a footprint of 15 m at 100 m <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</li>
+                        <li>A 1.2 m array narrows the footprint at 50 m from 7.5 m to about 21 cm <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</li>
+                        <li>To reach 17 mm at 100 m, the formula requires a rigid array about 30 m long <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</li>
+                    </ul>
+
+                    <h4>The synthetic aperture</h4>
+                    <p>The motion of the vehicle builds the aperture. The sonar pings at successive positions, and the recorded echoes are summed in software with their phase preserved <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. The synthetic length available at range R is <strong>L<sub>syn</sub> = R × λ / D</strong>, where D is the length of one element: 7.5 m at 50 m and 15 m at 100 m in the example above <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. Because the sound makes a round trip, the phase turns twice as fast, and the resolution becomes <strong>δ = D / 2</strong>: the range cancels out, and the result is 17 mm at any range <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. A shorter element gives a finer image, the reverse of a real aperture <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. The range resolution still comes from the bandwidth of the pulse and not from the distance <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</p>
+                    <figure>
+                        <img src="images/sas-resolution.svg" alt="Chart of along-track resolution against range: increasing for a real aperture, constant for a synthetic aperture">
+                        <figcaption>Figure 6 – Along-track resolution against range, from the formulas above (300 kHz, 1.2 m real array, 33 mm element). Original chart.</figcaption>
+                    </figure>
+
+                    <h4>What SAS needs</h4>
+                    <ul>
+                        <li><strong>A very accurate track.</strong> The sum must be coherent, so the position of the vehicle must be known to a small fraction of a wavelength. GPS does not work underwater and the drift of an inertial system is too large, so the track is reconstructed from the echoes themselves (micronavigation) <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. See <a href="../../positioning/ins/ins.html">INS</a> for the inertial side.</li>
+                        <li><strong>The sound speed.</strong> It has to be measured, because a small error shifts the image and defocuses it <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>. See <a href="../../oceanography/svp/svp.html">SVP</a>.</li>
+                        <li><strong>Back-projection.</strong> The echoes are summed in the time domain against the estimated geometry <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</li>
+                    </ul>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="comparison">6. SSS and SAS compared</h3>
+                    <p>Figure 7 puts the two systems side by side. In a conventional side scan (left) the beam is formed by the physical array, so its footprint widens with the range and the along-track detail is lost at long range. In a synthetic aperture sonar (right) the pings fired at successive positions along the track are combined with their phase, which builds a long array from the motion of the vehicle. The footprint no longer limits the detail, and the resolution stays at about half the element length at every range, provided that the track and the sound speed are known accurately <a class="cite" href="../references/references-geophysics.html#ref-aperturelab">(ApertureLab, why synthetic aperture)</a>.</p>
+                    <figure>
+                        <img src="images/sas-aperture.svg" alt="Left: a real aperture with a footprint that grows with range. Right: a synthetic aperture formed by pings along the track">
+                        <figcaption>Figure 7 – Real aperture and synthetic aperture. Original schematic drawing.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="summary">7. Summary</h3>
+                    <ul>
+                        <li>A <strong>side scan sonar</strong> images the seabed from the strength of the echoes, line by line, with a fan-shaped beam on each side.</li>
+                        <li>The image shows <strong>backscatter</strong>, a <strong>nadir gap</strong> under the towfish and <strong>shadows</strong> that give the height of objects.</li>
+                        <li>The <strong>frequency</strong> trades range against detail.</li>
+                        <li>A <strong>synthetic aperture</strong> combines pings along the track to reach a resolution of half the element length, independent of range, if the track and the sound speed are well known.</li>
+                    </ul>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Professional Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="sonography-sim.js"></script>
+    <script src="../../../nav.js"></script>
+</body>
+</html>

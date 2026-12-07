@@ -1,0 +1,182 @@
+/* =====================================================
+   HOME CAROUSEL (loaded AFTER style.css)
+   Slide 1 = main title + logo watermark, next slides = photos
+====================================================== */
+
+/* The hero is now the carousel itself */
+.hero.has-carousel { padding: 0; }
+.hero.has-carousel::before { display: none; }   /* watermark is drawn by the intro slide instead */
+
+.carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform .5s ease;
+    will-change: transform;
+}
+
+.carousel-slide {
+    position: relative;
+    flex: 0 0 100%;
+    height: clamp(430px, 46vw, 600px);
+    overflow: hidden;
+    background: #0b2a4a;
+    text-align: left;
+}
+
+/* ---------- Slide 1: title ---------- */
+.intro-slide {
+    background: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem 4.5rem;
+}
+.intro-slide::after {                            /* logo1.png watermark */
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(650px, 90%);
+    height: min(650px, 90%);
+    background: url('pictures/logo1.png') center / contain no-repeat;
+    opacity: .12;
+    pointer-events: none;
+}
+.intro-content { position: relative; z-index: 1; max-width: 800px; }
+.intro-slide h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.9rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+.intro-slide .hero-description { font-size: clamp(1rem, 2vw, 1.2rem); margin-bottom: 2rem; }
+.intro-slide .hero-buttons { flex-wrap: wrap; }
+
+/* ---------- Photo slides: shown whole, never cropped ---------- */
+.carousel-slide::before {                        /* blurred copy of the photo fills empty space */
+    content: "";
+    position: absolute;
+    inset: -30px;
+    background-image: var(--bg);
+    background-size: cover;
+    background-position: center;
+    filter: blur(24px) brightness(.55);
+}
+.intro-slide::before { display: none; }
+
+.carousel-slide img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Text highlight over each photo */
+.carousel-caption {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 4rem 3.5rem 2.5rem;
+    padding-left: max(4.5rem, calc((100% - 1200px) / 2));
+    color: var(--bg-white);
+    background: linear-gradient(to top, rgba(0,20,45,.85), rgba(0,20,45,0));
+}
+.carousel-tag {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--secondary-color);
+    margin-bottom: .4rem;
+}
+.carousel-caption h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 3vw, 2.2rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: .4rem;
+}
+.carousel-caption p { font-size: 1rem; opacity: .92; max-width: 600px; }
+.carousel-link {
+    display: inline-block; margin-top: .7rem; padding: .35rem 1rem;
+    font-family: var(--font-heading); font-size: .8rem; font-weight: 700; letter-spacing: .5px;
+    color: #fff; text-decoration: none; border: 1.5px solid var(--secondary-color); border-radius: 999px;
+    background: rgba(0,180,216,.18); transition: background .2s ease;
+}
+.carousel-link:hover, .carousel-link:focus-visible { background: var(--secondary-color); color: #00263f; outline: none; }
+
+/* Arrows */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px; height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.85);
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background .2s ease;
+    z-index: 2;
+}
+.carousel-btn:hover { background: #fff; }
+.carousel-btn:focus-visible { outline: 3px solid var(--secondary-color); }
+.carousel-btn.prev { left: 1rem; }
+.carousel-btn.next { right: 1rem; }
+
+/* Dots */
+.carousel-dots {
+    position: absolute;
+    left: 0; right: 0; bottom: 1.2rem;
+    display: flex;
+    justify-content: center;
+    gap: .6rem;
+    z-index: 2;
+}
+.carousel-dots button {
+    width: 11px; height: 11px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.5);
+    cursor: pointer;
+    transition: all .2s ease;
+}
+.carousel-dots button[aria-current="true"] { background: var(--secondary-color); transform: scale(1.3); }
+
+@media (max-width: 700px) {
+    .intro-slide { padding: 1.5rem 3.2rem; }
+    .carousel-caption { padding: 3rem 1.2rem 2.8rem 3.2rem; }
+    .carousel-link { margin-top: .5rem; font-size: .75rem; }
+    .carousel-caption p { font-size: .9rem; }
+    .carousel-btn { width: 36px; height: 36px; }
+    .carousel-btn.prev { left: .4rem; }
+    .carousel-btn.next { right: .4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-track { transition: none; }
+}
+
+/* ---------- Academy section: full-width survey animation with the text merged into it ---------- */
+.academy-merged { position: relative; width: 100%; height: clamp(480px, 42vw, 580px); overflow: hidden; background: #071a2f; color: #fff; }
+.academy-merged .academy-anim { position: absolute; inset: 0; }
+.academy-merged .academy-anim canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.academy-merged-text { position: absolute; left: 0; right: 0; bottom: 0; padding: 4.5rem 1.5rem 2.2rem; background: linear-gradient(to top, rgba(5,24,43,.95) 0%, rgba(5,24,43,.82) 55%, rgba(5,24,43,0) 100%); }
+.academy-merged-text .section-container { text-align: left; }
+.academy-merged-text .section-label { margin-bottom: .2rem; }
+.academy-merged-text h2 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: .6rem; }
+.academy-merged-text .academy-tag { display: block; margin-bottom: .3rem; color: var(--secondary-color); font-family: var(--font-heading); font-size: .72rem; font-weight: 700; letter-spacing: 2px; }
+.academy-merged-text h3 { color: #fff; font-family: var(--font-heading); font-size: clamp(1.1rem, 2.2vw, 1.5rem); margin-bottom: .4rem; }
+.academy-merged-text p:not(.section-label) { max-width: 680px; margin-bottom: 1rem; color: rgba(255,255,255,.92); }
+@media (max-width: 700px) { .academy-merged { height: 560px; } .academy-merged-text { padding-top: 3rem; } }

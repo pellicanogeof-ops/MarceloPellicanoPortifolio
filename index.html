@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Professional portfolio website - Geophysics, Hydrography & Geospatial Solutions">
     <title>Professional Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="carousel.css?v=7">
+    <link rel="stylesheet" href="about-highlights.css?v=1">
 </head>
 <body>
 
@@ -23,9 +26,50 @@
             <nav class="navigation">
                 <ul class="nav-links">
                     <li><a href="#home">Home</a></li>
+                    <li class="has-submenu">
+                        <a href="academy/academy.html" aria-haspopup="true">Academy</a>
+                        <div class="submenu">
+                            <div class="submenu-panel">
+                        <div class="submenu-col">
+                            <span class="submenu-title">Marine Geophysical Methods</span>
+                            <ul>
+                                <li><a href="academy/geophysics/bathymetry/bathymetry.html">Bathymetry</a></li>
+                                <li><a href="academy/geophysics/sonography/sonography.html">Sonography</a></li>
+                                <li><a href="academy/geophysics/seismic/seismic.html">Seismic</a></li>
+                                <li><a href="academy/geophysics/magnetic/magnetic.html">Magnetic</a></li>
+                                <li><a href="academy/geophysics/references/references-geophysics.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Acoustic Positioning</span>
+                            <ul>
+                                <li><a href="academy/positioning/usbl/usbl.html">USBL</a></li>
+                                <li><a href="academy/positioning/lbl/lbl.html">LBL</a></li>
+                                <li><a href="academy/positioning/ins/ins.html">INS</a></li>
+                                <li><a href="academy/positioning/calibrations/calibrations.html">Calibrations</a></li>
+                                <li><a href="academy/positioning/references/references-positioning.html">References</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-col">
+                            <span class="submenu-title">Oceanography Methods</span>
+                            <ul>
+                                <li><a href="academy/oceanography/svp/svp.html">SVP</a></li>
+                                <li><a href="academy/oceanography/tide/tide.html">Tide</a></li>
+                                <li><a href="academy/oceanography/references/references-oceanography.html">References</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="index.html#services" aria-haspopup="true">Services</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Services</span><ul><li><a href="services/hydrography/hydrography.html">Hydrography</a></li><li><a href="services/geophysics/geophysics.html">Geophysics</a></li><li><a href="services/gis-mapping/gis-mapping.html">GIS & Mapping</a></li><li><a href="services/data-processing/data-processing.html">Data Processing</a></li></ul></div></div></div>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="index.html#projects" aria-haspopup="true">Projects</a>
+                        <div class="submenu"><div class="submenu-panel submenu-panel-single"><div class="submenu-col"><span class="submenu-title">Selected Projects</span><ul><li><a href="projects/uxo/uxo.html">UXO Clearance & Removal</a></li><li><a href="projects/pipeline-inspection/pipeline-inspection.html">Pipeline Inspection</a></li><li><a href="projects/cable-lay/cable-lay.html">Cable Lay - Pre lay survey</a></li><li><a href="projects/auv/auv.html">Geophysical AUV</a></li></ul></div></div></div>
+                    </li>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
@@ -36,16 +80,233 @@
         <!-- =================================================
              HOME / HERO
         ================================================== -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <span class="hero-label">MARCELO PELLICANO FALLEIROS</span>
-                <h1>PelliScan</h1>
-                <p class="hero-description">
-                    Professional services in Offshore Data Analysis, Geophysics, Hydrography, GIS, and Survey.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="button button-primary">View Projects</a>
-                    <a href="#contact" class="button button-secondary">Get in Touch</a>
+        <section id="home" class="hero has-carousel">
+            <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Introduction and highlights from Academy, Services and Projects">
+                <div class="carousel-track">
+
+                    <!-- Slide 1: the main title (with the logo watermark behind it) -->
+                    <div class="carousel-slide intro-slide">
+                        <div class="intro-content">
+                            <span class="hero-label">PROFESSIONAL PORTFOLIO</span>
+                            <h1>Geophysics, Hydrography & Geospatial Solutions</h1>
+                            <p class="hero-description">
+                                Professional services in geophysics, hydrography, GIS, and data processing.
+                            </p>
+                            <div class="hero-buttons">
+                                <a href="#projects" class="button button-primary">View Projects</a>
+                                <a href="#contact" class="button button-secondary">Get in Touch</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academy -->
+                    <div class="carousel-slide">
+                        <img src="academy/images/academy-multibeam-preview.jpg" alt="Synthetic multibeam point cloud of a seabed with a channel and a ridge, rainbow colours showing depth" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">ACADEMY</span>
+                            <h3>Academy – Educational Base &amp; Technical Resources</h3>
+                            <p>Theory, guides and interactive figures on marine geophysics, acoustic positioning and oceanography.</p>
+                            <a class="carousel-link" href="academy/academy.html">Enter the Academy →</a>
+                        </div>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="carousel-slide">
+                        <img src="services/hydrography/images/MBES_Hydrography_Dam.jpg" alt="Surveyor on a small boat with a multibeam transducer pole" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">SERVICES</span>
+                            <h3>Hydrography</h3>
+                            <p>Hydrographic survey, bathymetric data processing and quality control.</p>
+                            <a class="carousel-link" href="services/hydrography/hydrography.html">View the service →</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="services/geophysics/images/sismica_041.jpg" alt="Crew handling a seismic cable on the vessel deck" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">SERVICES</span>
+                            <h3>Geophysics</h3>
+                            <p>Geophysical survey, interpretation and data processing.</p>
+                            <a class="carousel-link" href="services/geophysics/geophysics.html">View the service →</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="projects/pipeline-inspection/images/NM_Map_Long_View.png" alt="Pipeline route displayed in a mapping software" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">SERVICES</span>
+                            <h3>GIS &amp; Mapping</h3>
+                            <p>GIS analysis, spatial data processing and cartographic products.</p>
+                            <a class="carousel-link" href="services/gis-mapping/gis-mapping.html">View the service →</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="services/data-processing/images/Vessel.jpg" alt="Survey vessel at sea" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">SERVICES</span>
+                            <h3>Data Processing</h3>
+                            <p>Automation, quality control and processing workflows using modern tools.</p>
+                            <a class="carousel-link" href="services/data-processing/data-processing.html">View the service →</a>
+                        </div>
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="carousel-slide">
+                        <img src="UXO.jpg" alt="UXO clearance project" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">PROJECTS</span>
+                            <h3>UXO Clearance &amp; Removal</h3>
+                            <p>Identification and safe clearance of unexploded ordnance in marine environments.</p>
+                            <a class="carousel-link" href="projects/uxo/uxo.html">View the project →</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="pipelineinspection.jpg" alt="Pipeline inspection project" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">PROJECTS</span>
+                            <h3>Pipeline Inspection</h3>
+                            <p>Detailed surveying and structural integrity assessment for underwater pipelines.</p>
+                            <a class="carousel-link" href="projects/pipeline-inspection/pipeline-inspection.html">View the project →</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="pre-lay.jpg" alt="Cable lay pre-lay survey" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">PROJECTS</span>
+                            <h3>Cable Lay – Pre-lay Survey</h3>
+                            <p>Comprehensive seabed mapping prior to submarine cable installation.</p>
+                            <a class="carousel-link" href="projects/cable-lay/cable-lay.html">View the project →</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="AUV.jpg" alt="Geophysical AUV project" loading="lazy">
+                        <div class="carousel-caption">
+                            <span class="carousel-tag">PROJECTS</span>
+                            <h3>Geophysical AUV</h3>
+                            <p>Deployment of Autonomous Underwater Vehicles for high-resolution geophysical data acquisition.</p>
+                            <a class="carousel-link" href="projects/auv/auv.html">View the project →</a>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class="carousel-btn prev" aria-label="Previous slide">&#8249;</button>
+                <button type="button" class="carousel-btn next" aria-label="Next slide">&#8250;</button>
+                <div class="carousel-dots"></div>
+            </div>
+        </section>
+
+        <!-- =================================================
+             ACADEMY CARD SECTION
+        ================================================== -->
+        <section id="academy" class="academy-merged">
+            <div class="academy-anim" role="img" aria-label="Animation in plan view: a survey vessel makes four passes, left to right, over the same area; synthetic multibeam, side-scan sonar and magnetic data replace one another behind it">
+                <canvas></canvas>
+            </div>
+            <div class="academy-merged-text">
+                <div class="section-container">
+                    <p class="section-label">KNOWLEDGE BASE</p>
+                    <h2>Academy</h2>
+                    <span class="academy-tag">BACKGROUND &gt; ACOUSTICS &gt; GEOPHYSICS &gt; OCEANOGRAPHY</span>
+                    <h3>Educational Base and Theory Resources</h3>
+                    <p>Explore comprehensive technical material, bathymetric lectures, field guides, and data processing workflows structured within our knowledge portal.</p>
+                    <a href="academy/academy.html" class="button button-primary">
+                        Enter Academy Portal ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================
+             SERVICES
+        ================================================== -->
+        <section id="services" class="section">
+            <div class="section-container">
+                <p class="section-label">EXPERTISE</p>
+                <h2>Services</h2>
+                <div class="cards">
+                    <a class="card card-link" href="services/hydrography/hydrography.html">
+                        <h3>Hydrography</h3>
+                        <p>Hydrographic survey, bathymetric data processing, and quality control.</p>
+                        <div class="card-slider" aria-label="Hydrography photos"><div class="card-slider-track"><img src="services/hydrography/images/sunset.jpg" alt="Sun setting on the horizon over a calm sea."><img src="services/hydrography/images/MBES_Hydrography_Dam.jpg" alt="Person on a small survey boat next to a multibeam echosounder head mounted on a pole."><img src="services/hydrography/images/SVP.jpg" alt="Sound velocity probe fixed to a metal frame with clamps and cable ties."><img src="services/hydrography/images/harbour.jpg" alt="Container terminal with large cranes and a ship alongside, seen from the water."><img src="services/hydrography/images/sunset.jpg" alt="" aria-hidden="true"></div></div>
+                    </a>
+                    <a class="card card-link" href="services/geophysics/geophysics.html">
+                        <h3>Geophysics</h3>
+                        <p>Geophysical survey, interpretation, and data processing.</p>
+                        <div class="card-slider" aria-label="Geophysics photos"><div class="card-slider-track"><img src="services/geophysics/images/pessoas_001.jpg" alt="Survey team on the bow of the vessel during a geophysical cruise."><img src="services/geophysics/images/sondagem_021.jpg" alt="Crew member in a hard hat, life vest and mask kneeling on the deck at night next to a white pipe section."><img src="services/geophysics/images/sondagem_022e.jpg" alt="Four crew members in hard hats and life vests handling a long white pipe on the deck at night."><img src="services/geophysics/images/sismica_041.jpg" alt="Two crew members on a green deck with a long cream-coloured cable laid out in loops and a white comb-like hydrophone array being carried."><img src="services/geophysics/images/sismica_009.jpg" alt="Two crew members in hard hats and life vests working on a seismic hydrophone array on deck."><img src="services/geophysics/images/pessoas_001.jpg" alt="" aria-hidden="true"></div></div>
+                    </a>
+                    <a class="card card-link" href="services/gis-mapping/gis-mapping.html">
+                        <h3>GIS & Mapping</h3>
+                        <p>GIS analysis, spatial data processing, and cartographic products.</p>
+                        <video class="card-video" src="services/gis-mapping/video/UXO_Pelliscan.mp4" muted loop playsinline preload="metadata" aria-label="UXO_PelliScan plugin video"></video>
+                    </a>
+                    <a class="card card-link" href="services/data-processing/data-processing.html">
+                        <h3>Data Processing</h3>
+                        <p>Automation, quality control, and processing workflows using modern tools.</p>
+                        <div class="card-slider" aria-label="Data Processing photos"><div class="card-slider-track"><img src="services/data-processing/images/AUV_hangar.jpg" alt="Person taking a selfie in an offshore hangar with an orange autonomous underwater vehicle behind them."><img src="services/data-processing/images/EPI.jpg" alt="Person in red coverall, hard hat and safety glasses in a vessel corridor."><img src="services/data-processing/images/Vessel.jpg" alt="Red and white offshore construction vessel at sea under a blue sky."><img src="services/data-processing/images/Airplan.jpg" alt="Person taking a selfie inside a small aircraft cabin."><img src="services/data-processing/images/AUV_hangar.jpg" alt="" aria-hidden="true"></div></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================
+             PROJECTS
+        ================================================== -->
+        <section id="projects" class="section section-light">
+            <div class="section-container">
+                <p class="section-label">PORTFOLIO</p>
+                <h2>Selected Projects</h2>
+                <div class="projects-grid">
+                    
+                    <!-- UXO Project Linking to /projects/uxo/uxo.html -->
+                    <article class="project">
+                        <a href="projects/uxo/uxo.html" class="project-card-link">
+                            <div class="project-image">
+                                <img src="UXO.jpg" alt="UXO Clearance & Removal">
+                            </div>
+                            <div class="project-content">
+                                <span class="project-category">GEOPHYSICS</span>
+                                <h3>UXO Clearance & Removal</h3>
+                                <p>Identification and safe clearance of unexploded ordnance in marine environments.</p>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project">
+                        <a href="projects/pipeline-inspection/pipeline-inspection.html" class="project-card-link">
+                        <div class="project-image">
+                            <img src="pipelineinspection.jpg" alt="Pipeline Inspection">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">INSPECTION</span>
+                            <h3>Pipeline Inspection</h3>
+                            <p>Detailed surveying and structural integrity assessment for underwater pipelines.</p>
+                        </div>
+                        </a>
+                    </article>
+
+                    <article class="project">
+                        <a href="projects/cable-lay/cable-lay.html" class="project-card-link">
+                        <div class="project-image">
+                            <img src="pre-lay.jpg" alt="Cable Lay Pre-lay Survey">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">SURVEY</span>
+                            <h3>Cable Lay - Pre lay survey</h3>
+                            <p>Comprehensive seabed mapping prior to submarine cable installation operations.</p>
+                        </div>
+                        </a>
+                    </article>
+
+                    <article class="project">
+                        <a href="projects/auv/auv.html" class="project-card-link">
+                        <div class="project-image">
+                            <img src="AUV.jpg" alt="Geophysical AUV">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">AUTONOMOUS</span>
+                            <h3>Geophysical AUV</h3>
+                            <p>Deployment of Autonomous Underwater Vehicles for high-resolution geophysical data acquisition.</p>
+                        </div>
+                        </a>
+                    </article>
+
                 </div>
             </div>
         </section>
@@ -57,137 +318,31 @@
             <div class="section-container">
                 <p class="section-label">ABOUT</p>
                 <h2>About Me</h2>
-
+                
                 <div class="about-grid">
                     <div class="about-profile">
                         <img src="PROFILE.jpg" alt="Profile Picture" class="profile-image">
                         <div class="about-text">
-                            <p>
-                                Bachelor's degree in Geophysics and a master's degree in Oceanography, with over five years of experience in marine geophysics projects.
-                            <p>
-                                Contributed to a range of Marine Project types including hydrographic surveys, dredging operations, pipeline inspections, As-Built and As-Laid geophysical surveys and UXO investigations.
-                            <p>
-                                Proficient using industry standard software’s, quick learner and scripts developer (python).
-                            <p>
-                                Develop workflow strategies to effectively meet client objectives and technical requirements.
-                            </p>
+                            <p>I hold a bachelor's degree in Geophysics and a master's degree in Oceanography, with over five years of experience in marine geophysics projects.</p>
+                            <p>During this time, I have contributed to a range of project types including hydrographic surveys, dredging operations, pipeline inspections, As-Built and As-Laid geophysical surveys and UXO investigations.</p>
+                            <p>I am proficient in using industry standard software, a quick learner, and a script developer (Python) to increase workflow strategies to effectively meet client objectives and technical requirements.</p>
                         </div>
                     </div>
 
                     <div class="about-highlight">
                         <div class="highlight-item">
                             <strong>Experience</strong>
-                            <span>Offshore Data Analysis Solutions</span>
+                            <span class="rotator" data-items="Geophysical and Data Processing Solutions|AUV and Survey Operator|Hydrographic Survey" aria-label="Experience: Geophysical and Data Processing Solutions, AUV and Survey Operator, Hydrographic Survey">Geophysical and Data Processing Solutions</span>
                         </div>
                         <div class="highlight-item">
                             <strong>Expertise</strong>
-                            <span>Geophysical - Marine Site Caracterization and Data Processing - Marine Assests Integrity</span>
+                            <span class="rotator" data-items="Marine Site Characterization|Asset Integrity|Inspection Remediation Maintenance|Deep and Shallow Waters" aria-label="Expertise: Marine Site Characterization, Asset Integrity, Inspection Remediation Maintenance, Deep and Shallow Waters">Marine Site Characterization</span>
                         </div>
                         <div class="highlight-item">
                             <strong>Location</strong>
-                            <span>Brazil, United Kigdom, United States, Norway, Netherlands and Germany</span>
+                            <span class="rotator" data-items="Countries - Brazil, United Kingdom, United States, Norway, Netherlands and Germany|Remote|ROC Centers|Onboard" aria-label="Location: Countries - Brazil, United Kingdom, United States, Norway, Netherlands and Germany, Remote, ROC Centers, Onboard">Countries - Brazil, United Kingdom, United States, Norway, Netherlands and Germany</span>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================
-             SERVICES
-        ================================================== -->
-        <section id="services" class="section section-light">
-            <div class="section-container">
-                <p class="section-label">EXPERTISE</p>
-                <h2>Services</h2>
-                <div class="cards">
-                    <article class="card">
-                        <div class="card-number">01</div>
-                        <h3>Hydrography</h3>
-                        <p>Hydrographic survey, bathymetric data processing, and quality control.</p>
-                    </article>
-                    <article class="card">
-                        <div class="card-number">02</div>
-                        <h3>Geophysics</h3>
-                        <p>Geophysical survey, interpretation, and data processing.</p>
-                    </article>
-                    <article class="card">
-                        <div class="card-number">03</div>
-                        <h3>GIS & Mapping</h3>
-                        <p>GIS analysis, spatial data processing, and cartographic products.</p>
-                    </article>
-                    <article class="card">
-                        <div class="card-number">04</div>
-                        <h3>Data Processing</h3>
-                        <p>Automation, quality control, and processing workflows using modern tools.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================
-             PROJECTS (With Images)
-        ================================================== -->
-        <section id="projects" class="section">
-            <div class="section-container">
-                <p class="section-label">PORTFOLIO</p>
-                <h2>Selected Projects</h2>
-                <div class="projects-grid">
-
-                    <article class="project">
-                        <div class="project-image">
-                            <img src="UXO.jpg" alt="UXO Clearance & Removal">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-category">GEOPHYSICS</span>
-                            <h3>UXO Clearance & Removal</h3>
-                            <p>Identification and safe clearance of unexploded ordnance in marine environments.</p>
-                        </div>
-                    </article>
-
-                    <article class="project">
-                        <div class="project-image">
-                            <img src="pipelineinspection.jpg" alt="Pipeline Inspection">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-category">INSPECTION</span>
-                            <h3>Pipeline Inspection</h3>
-                            <p>Detailed surveying and structural integrity assessment for underwater pipelines.</p>
-                        </div>
-                    </article>
-
-                    <article class="project">
-                        <div class="project-image">
-                            <img src="pre-lay.jpg" alt="Cable Lay Pre-lay Survey">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-category">SURVEY</span>
-                            <h3>Cable Lay - Pre lay survey</h3>
-                            <p>Comprehensive seabed mapping prior to submarine cable installation operations.</p>
-                        </div>
-                    </article>
-
-                    <article class="project">
-                        <div class="project-image">
-                            <img src="AUV.jpg" alt="Geophysical AUV">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-category">AUTONOMOUS</span>
-                            <h3>Geophysical AUV</h3>
-                            <p>Deployment of Autonomous Underwater Vehicles for high-resolution geophysical data acquisition and Data Analysis.</p>
-                        </div>
-                    </article>
-
-                    <article class="project">
-                        <div class="project-image">
-                            <img src="dreding.jpg" alt="Dredging Projects">
-                        </div>
-                        <div class="project-content">
-                            <span class="project-category">HYDROGRAPHY</span>
-                            <h3>Dredging Projects</h3>
-                            <p>Pre and post-dredge bathymetric surveys to calculate volume and ensure channel depth compliance.</p>
-                        </div>
-                    </article>
-
                 </div>
             </div>
         </section>
@@ -195,14 +350,14 @@
         <!-- =================================================
              CONTACT
         ================================================== -->
-        <section id="contact" class="section contact-section section-light">
+        <section id="contact" class="section contact-section">
             <div class="section-container">
                 <p class="section-label">CONTACT</p>
-                <h2>Working for a Better World</h2>
+                <h2>Working for a Safety World</h2>
                 <p class="contact-description">
                     If you would like to discuss a project, collaboration, or professional opportunity, feel free to get in touch.
                 </p>
-
+                
                 <div class="contact-info-box">
                     <p><strong>Phone:</strong> +55 61 999474967</p>
                     <p><strong>Email:</strong> <a href="mailto:pelliscan21@gmail.com">pelliscan21@gmail.com</a></p>
@@ -223,5 +378,32 @@
         <p>© 2026 Professional Portfolio. All rights reserved.</p>
     </footer>
 
+    <script src="carousel.js?v=6"></script>
+    <script src="academy-survey-animation.js?v=7"></script>
+    <script src="about-highlights.js?v=1"></script>
+    <script>
+        // Service cards: photos slide past under the text
+        document.querySelectorAll('.card-slider-track').forEach((track, k) => {
+            const n = track.children.length - 1;   // last image repeats the first, for a seamless loop
+            let i = 0;
+            setTimeout(() => setInterval(() => {
+                i++;
+                track.style.transition = 'transform .6s ease';
+                track.style.transform = 'translateX(-' + (i * 100) + '%)';
+                if (i === n) {
+                    setTimeout(() => { track.style.transition = 'none'; track.style.transform = 'translateX(0)'; i = 0; }, 650);
+                }
+            }, 2500), k * 800);   // small offset so the cards do not move in lockstep
+        });
+    </script>
+    <script>
+        // GIS card: the video plays while the mouse is over the card
+        document.querySelectorAll('.card-video').forEach(v => {
+            const card = v.closest('.card');
+            card.addEventListener('mouseenter', () => v.play().catch(() => {}));
+            card.addEventListener('mouseleave', () => { v.pause(); v.currentTime = 0; });
+        });
+    </script>
+    <script src="nav.js"></script>
 </body>
 </html>

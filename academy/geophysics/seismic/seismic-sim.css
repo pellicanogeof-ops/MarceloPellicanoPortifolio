@@ -1,0 +1,69 @@
+/* Interactive seismic simulation (Figure 1) - styled with the site tokens from style.css */
+#seismic-sim { font-family: var(--font-body); color: var(--text-dark); }
+
+.ssim-panel { background: var(--bg-light); border: 1px solid var(--border-color); border-radius: 10px; padding: .6rem .8rem; margin-bottom: .6rem; display: grid; gap: .5rem; }
+.ssim-row { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: flex-end; }
+.ssim-row-end { align-items: center; justify-content: space-between; padding-top: .5rem; border-top: 1px solid var(--border-color); }
+.ssim-group { display: flex; flex-direction: column; gap: .2rem; min-width: 0; }
+.ssim-grow { flex: 1 1 260px; }
+.ssim-label { font-family: var(--font-heading); font-size: .65rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--text-light); }
+.ssim-label b { color: var(--primary-color); font-weight: 700; letter-spacing: 0; text-transform: none; margin-left: .4rem; font-size: .85rem; }
+
+/* segmented controls */
+.ssim-seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border-color); border-radius: 8px; background: #fff; overflow: hidden; }
+.ssim-segbtn { font: 500 .8rem var(--font-body); color: var(--text-dark); background: transparent; border: 0; border-right: 1px solid var(--border-color); padding: .3rem .7rem; cursor: pointer; transition: background .15s, color .15s; }
+.ssim-segbtn:last-child { border-right: 0; }
+.ssim-segbtn:hover { background: #eef4fb; }
+.ssim-segbtn[aria-pressed="true"] { background: var(--primary-color); color: #fff; }
+.ssim-segbtn:focus-visible, .ssim-fire:focus-visible, .ssim-reset:focus-visible, .ssim-chip input:focus-visible + span { outline: 2px solid var(--secondary-color); outline-offset: 2px; }
+
+/* sliders */
+.ssim-slider { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 3px; background: #d8e3ef; outline: none; margin: .35rem 0; }
+.ssim-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; border-radius: 50%; background: var(--primary-color); border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
+.ssim-slider::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--primary-color); border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
+.ssim-gain { display: flex; align-items: center; gap: .6rem; font-size: .8rem; color: var(--text-light); }
+.ssim-gain .ssim-slider { width: 90px; margin: 0; }
+
+/* toggle chips */
+.ssim-chips { display: flex; flex-wrap: wrap; gap: .35rem .45rem; align-items: center; }
+.ssim-chip { cursor: pointer; }
+.ssim-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.ssim-chip span { display: inline-block; font-size: .78rem; padding: .2rem .65rem; border: 1px solid var(--border-color); border-radius: 999px; background: #fff; color: var(--text-light); transition: all .15s; }
+.ssim-chip span::before { content: "○ "; }
+.ssim-chip input:checked + span { background: #e6f1fb; border-color: var(--primary-color); color: var(--primary-color); font-weight: 500; }
+.ssim-chip input:checked + span::before { content: "● "; }
+
+/* actions: reuse the site buttons */
+.ssim-actions { display: flex; gap: .6rem; }
+.ssim-actions .button { margin: 0; padding: .35rem 1rem; font-size: .8rem; cursor: pointer; }
+
+.ssim-info { font-size: .9rem; line-height: 1.55; color: var(--text-dark); background: #fff; border: 1px solid var(--border-color); border-left: 4px solid var(--secondary-color); border-radius: 8px; padding: .75rem 1rem; margin-bottom: .8rem; }
+.ssim-rule { display: block; color: var(--text-light); font-size: .85rem; margin-top: .2rem; }
+
+.ssim-stage { margin: 0 0 .7rem; border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; background: #fff; }
+.ssim-stage canvas { display: block; touch-action: manipulation; }
+.ssim-bands { cursor: pointer; }
+.ssim-hint { font-size: .9rem; color: var(--text-light); margin: .3rem 0 0; }
+
+@media (max-width: 600px) {
+    .ssim-segbtn { padding: .45rem .65rem; font-size: .82rem; }
+    .ssim-row-end { justify-content: flex-start; }
+    .ssim-actions { width: 100%; }
+    .ssim-actions .button { flex: 1; text-align: center; }
+}
+
+.ssim-actions .button { border: 2px solid transparent; line-height: 1.2; }
+.ssim-actions .button-primary { border-color: var(--secondary-color); }
+.ssim-actions .button-primary:hover { border-color: #0096b4; }
+.ssim-actions .button-secondary { background: #fff; border-color: var(--primary-color); color: var(--primary-color); }
+.ssim-actions .button-secondary:hover { background: var(--primary-color); color: #fff; }
+
+.ssim-actions .button { border-width: 1px; }
+
+/* ---- compact: one row of controls, model and gather side by side ---- */
+.ssim-compact { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: flex-end; padding: .45rem .7rem; margin-bottom: .4rem; }
+.ssim-compact .ssim-actions { margin-left: auto; }
+.ssim-two { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.ssim-two .ssim-stage { margin: 0 0 .4rem; }
+@media (max-width: 700px) { .ssim-two { grid-template-columns: 1fr; } }
+#seismic-sim { max-width: 1000px; margin-left: auto; margin-right: auto; }

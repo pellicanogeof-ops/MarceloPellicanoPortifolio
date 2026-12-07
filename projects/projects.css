@@ -1,0 +1,138 @@
+/* =====================================================
+   PROJECTS – shared styles (loaded AFTER ../../style.css)
+====================================================== */
+
+.page-hero { padding: 3.5rem 2rem; }
+.page-hero h1 { font-size: 2.4rem; }
+
+.breadcrumb { max-width: 1200px; margin: 1.5rem auto 0; padding: 0 2rem; font-size: .9rem; color: var(--text-light); }
+.breadcrumb a { color: var(--primary-color); font-weight: 500; }
+.breadcrumb a:hover { text-decoration: underline; }
+
+/* ---------- Layout: left menu + content ---------- */
+.project-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 860px);
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem 5rem;
+    justify-content: center;
+}
+
+.project-menu {
+    position: sticky;
+    top: calc(var(--header-h, 82px) + 28px);
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+.menu-btn {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: .95rem;
+    text-align: left;
+    padding: .95rem 1.2rem;
+    background: var(--bg-white);
+    color: var(--text-dark);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+.menu-btn:hover { border-left-color: var(--secondary-color); color: var(--primary-color); }
+.menu-btn[aria-selected="true"] {
+    background: var(--primary-color);
+    color: var(--bg-white);
+    border-color: var(--primary-color);
+    border-left-color: var(--secondary-color);
+}
+.menu-btn:focus-visible { outline: 2px solid var(--secondary-color); outline-offset: 2px; }
+
+/* ---------- Content ---------- */
+.project-body { font-size: 1.05rem; line-height: 1.8; min-height: 300px; }
+.project-body h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+.project-body h3 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    margin: 2rem 0 .6rem;
+}
+.project-body p { margin-bottom: 1.1rem; }
+.project-body ul { margin: 0 0 1.2rem 1.4rem; }
+.project-body li { margin-bottom: .4rem; }
+
+/* [placeholders] you still need to fill in */
+.todo { background: #fff3cd; padding: 0 .25rem; border-radius: 3px; }
+
+.coming-soon {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    color: var(--text-light);
+    background: var(--bg-light);
+    border: 1px dashed var(--border-color);
+    border-radius: 8px;
+}
+
+/* Photo gallery (used once photos are added) */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; height: 280px; object-fit: cover; border-radius: 6px; border: 1px solid var(--border-color); cursor: zoom-in; }
+.gallery figcaption { font-size: .85rem; color: var(--text-light); margin-top: .5rem; line-height: 1.4; }
+
+.gallery-wide { grid-template-columns: 1fr; gap: 2rem; }
+.gallery-wide img { height: auto; max-height: 560px; object-fit: contain; background: #1f2328; }
+
+[hidden] { display: none !important; }
+
+/* ---------- Mobile: menu goes above the content ---------- */
+@media (max-width: 800px) {
+    .project-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 1.25rem 4rem; }
+    .project-menu { position: static; flex-direction: row; overflow-x: auto; }
+    .menu-btn { white-space: nowrap; }
+    .breadcrumb { padding: 0 1.25rem; }
+    .page-hero h1 { font-size: 1.9rem; }
+    .header-container { flex-direction: column; gap: .75rem; }
+    .nav-links { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+}
+
+/* Procedures: password gate and document viewer */
+.proc-gate form { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0 .5rem; }
+.proc-gate label { font-weight: 500; }
+.proc-gate input[type="password"] { padding: .6rem .8rem; border: 1px solid var(--border-color); border-radius: 4px; font-size: 1rem; min-width: 220px; }
+.proc-gate .button { border: 0; cursor: pointer; font-size: 1rem; }
+.proc-msg { min-height: 1.4em; color: #b3261e; font-size: .95rem; }
+.proc-bar { margin: 0 0 1rem; }
+.proc-link { background: none; border: 0; padding: 0; color: var(--primary-color); font: inherit; font-weight: 500; cursor: pointer; text-decoration: underline; }
+.project-body .proc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.proc-item { display: block; width: 100%; text-align: left; text-decoration: none; color: var(--text-dark); padding: .9rem 1.1rem; background: var(--bg-light); border: 1px solid var(--border-color); border-left: 4px solid var(--secondary-color); border-radius: 6px; font: inherit; cursor: pointer; }
+.proc-item:hover { border-left-color: var(--primary-color); }
+.proc-item:disabled { opacity: .5; cursor: not-allowed; }
+.proc-frame { width: 100%; height: 75vh; min-height: 480px; border: 1px solid var(--border-color); border-radius: 6px; background: #fff; }
+#proc-viewer h3 { margin: 0 0 .8rem; font-family: var(--font-heading); font-size: 1.1rem; }
+
+/* ---------- Photo memorial (Services pages) ---------- */
+.memorial { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.6rem; }
+.memorial-item { margin: 0; background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 8px; overflow: hidden; }
+.memorial-item img { width: 100%; height: 240px; object-fit: cover; display: block; }
+.memorial-item figcaption { padding: 1rem 1.1rem 1.2rem; font-size: .92rem; line-height: 1.55; color: var(--text-light); }
+.memorial-item figcaption strong { display: block; font-family: var(--font-heading); font-size: 1rem; color: var(--text-dark); margin-bottom: .25rem; }
+.memorial-photo { height: 240px; display: flex; align-items: center; justify-content: center; background: var(--bg-light); color: var(--text-light); border-bottom: 1px dashed var(--border-color); }
+
+/* README blocks (GIS & Mapping > Code) */
+.project-body h4 { font-family: var(--font-heading); font-size: 1.05rem; color: var(--text-dark); margin: 1.6rem 0 .5rem; }
+.readme-table { border-collapse: collapse; margin: 0 0 1.2rem; font-size: .95rem; }
+.readme-table th, .readme-table td { border: 1px solid var(--border-color); padding: .45rem .9rem; text-align: left; }
+.readme-table th { background: var(--bg-light); }
+.readme-code { background: #1f2328; color: #e6edf3; padding: 1rem 1.2rem; border-radius: 6px; overflow-x: auto; font-size: .9rem; line-height: 1.5; margin-bottom: 1.2rem; }
+.project-body code { background: var(--bg-light); padding: .05rem .35rem; border-radius: 3px; font-size: .92em; }
+
+/* Video on a service page */
+.service-video { display: block; width: 100%; max-width: 900px; border-radius: 8px; background: #000; }

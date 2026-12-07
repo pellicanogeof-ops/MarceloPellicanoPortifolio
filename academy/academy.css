@@ -1,0 +1,195 @@
+/* =====================================================
+   ACADEMY – shared styles (loaded AFTER ../style.css)
+====================================================== */
+
+/* Page hero */
+.page-hero { padding: 3.5rem 2rem; }
+.page-hero h1 { font-size: 2.4rem; }
+
+/* ---------- Hub: topic cards ---------- */
+.topic-card { display: block; color: inherit; }
+.topic-card p { color: var(--text-light); }
+.topic-status {
+    display: inline-block;
+    margin-top: 1rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: .8rem;
+}
+.topic-card.available .topic-status { color: var(--primary-color); }
+.topic-card.soon { opacity: .6; }
+.topic-card.soon:hover { transform: none; box-shadow: none; }
+.topic-card.soon .topic-status { color: var(--text-light); }
+
+/* ---------- Topic bar (switch between topics) ---------- */
+.topic-bar {
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: var(--header-h, 82px);   /* just under the sticky site header */
+    z-index: 900;
+}
+.topic-tabs {
+    display: flex;
+    gap: .25rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    overflow-x: auto;
+}
+.topic-tab {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: .9rem;
+    padding: 1rem 1.3rem;
+    border-bottom: 3px solid transparent;
+    color: var(--text-light);
+    white-space: nowrap;
+}
+a.topic-tab:hover { color: var(--primary-color); }
+.topic-tab.current { color: var(--primary-color); border-bottom-color: var(--secondary-color); }
+.topic-tab.soon { opacity: .5; cursor: default; }
+
+.breadcrumb { max-width: 1200px; margin: 1.5rem auto 0; padding: 0 2rem; font-size: .9rem; color: var(--text-light); }
+.breadcrumb a { color: var(--primary-color); font-weight: 500; }
+.breadcrumb a:hover { text-decoration: underline; }
+
+/* ---------- Topic page layout: contents + article ---------- */
+.topic-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 760px);
+    gap: 3.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem 5rem;
+    justify-content: center;
+}
+.toc { position: sticky; top: calc(var(--header-h, 82px) + 88px); align-self: start; font-size: .9rem; }
+.toc-title { font-family: var(--font-heading); font-weight: 700; font-size: .85rem; margin-bottom: .8rem; }
+.toc ol { list-style: none; border-left: 2px solid var(--border-color); }
+.toc a { display: block; padding: .4rem 0 .4rem 1rem; margin-left: -2px; border-left: 2px solid transparent; color: var(--text-light); }
+.toc a:hover { color: var(--primary-color); border-left-color: var(--secondary-color); }
+
+/* ---------- Article typography ---------- */
+.article { font-size: 1.05rem; line-height: 1.8; }
+.article h2 { font-size: 2.1rem; margin: 0 0 .3rem; }
+.article .topic-sub { color: var(--text-light); margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); }
+.article h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin: 3rem 0 1rem;
+    scroll-margin-top: calc(var(--header-h, 82px) + 88px);     /* keeps headings clear of the sticky bars */
+}
+.article p { margin-bottom: 1.2rem; }
+
+.article figure { margin: 2rem 0; text-align: center; }
+.article figure img { max-width: 100%; height: auto; border: 1px solid var(--border-color); border-radius: 6px; }
+.article figcaption { margin-top: .7rem; font-size: .9rem; line-height: 1.5; color: var(--text-light); text-align: left; }
+
+.equation {
+    margin: 1.8rem 0;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    background: var(--bg-light);
+    border-left: 4px solid var(--secondary-color);
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 900px) {
+    .topic-layout { grid-template-columns: minmax(0, 1fr); padding: 2rem 1.25rem 4rem; }
+    .toc { display: none; }
+    .topic-bar { position: static; }
+    .topic-tabs { padding: 0 .5rem; }
+    .breadcrumb { padding: 0 1.25rem; }
+    .page-hero h1 { font-size: 1.9rem; }
+    .header-container { flex-direction: column; gap: .75rem; }
+    .nav-links { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+}
+
+/* ---------- Tables inside articles ---------- */
+.article .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+.article table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.5; }
+.article caption { text-align: left; font-size: .9rem; color: var(--text-light); padding-bottom: .6rem; }
+.article th, .article td { padding: .7rem 1rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+.article th { font-family: var(--font-heading); font-size: .85rem; background: var(--bg-light); color: var(--primary-color); }
+.article td:last-child, .article th:last-child { text-align: right; white-space: nowrap; }
+
+/* ---------- References list ---------- */
+.ref-list { list-style: none; counter-reset: ref; margin: 0; padding: 0; }
+.ref-list li {
+    counter-increment: ref;
+    position: relative;
+    padding: 1rem 1rem 1rem 3rem;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.ref-list li::before {
+    content: counter(ref);
+    position: absolute;
+    left: .6rem; top: 1rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: .85rem;
+    color: var(--secondary-color);
+}
+.ref-list a.ref-link { color: var(--text-dark); }
+.ref-list a.ref-link:hover { color: var(--primary-color); text-decoration: underline; }
+.ref-tag {
+    display: inline-block;
+    margin-left: .5rem;
+    padding: .1rem .55rem;
+    font-family: var(--font-heading);
+    font-size: .7rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    white-space: nowrap;
+}
+.ref-note { color: var(--text-light); font-size: .9rem; margin-top: 2rem; }
+
+/* ---------- Hub groups and placeholder pages ---------- */
+.group-title { font-size: 1.6rem; margin: 3.5rem 0 1.5rem; }
+.section-container > .group-title:first-child { margin-top: 0; }
+
+.soon-box {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    color: var(--text-light);
+    background: var(--bg-light);
+    border: 1px dashed var(--border-color);
+    border-radius: 8px;
+}
+
+/* ---------- Citations, callouts and text tables ---------- */
+.article a.cite { font-size: .85em; color: var(--primary-color); white-space: nowrap; }
+.article a.cite:hover { text-decoration: underline; }
+
+.callout {
+    margin: 1.8rem 0;
+    padding: 1.1rem 1.3rem;
+    background: var(--bg-light);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 0 6px 6px 0;
+}
+.callout strong { font-family: var(--font-heading); color: var(--primary-color); }
+
+.article table.table-text th,
+.article table.table-text td { text-align: left; white-space: normal; vertical-align: top; }
+.article ul, .article ol.steps { margin: 0 0 1.2rem 1.4rem; }
+.article li { margin-bottom: .5rem; }
+.article figure img[src$=".svg"] { background: #fff; }
+
+/* Sub-headings inside a chapter */
+.article h4 {
+    font-family: var(--font-heading);
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 1.6rem 0 .6rem;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Procedures encryptor (local tool)</title>
+<style>
+ body{font-family:Arial,Helvetica,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#333;line-height:1.5}
+ h1{font-size:1.4rem;color:#0056b3} textarea{width:100%;height:220px;font-family:Consolas,monospace;font-size:.9rem}
+ input[type=password]{padding:.5rem;width:260px} button{padding:.6rem 1.2rem;background:#0056b3;color:#fff;border:0;border-radius:4px;cursor:pointer;font-size:1rem}
+ .note{background:#fff4ec;border-left:4px solid #e8590c;padding:.6rem .9rem;font-size:.92rem} #out{color:#2e7d32;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>Procedures encryptor</h1>
+<p class="note">Local tool: open this file on your own computer. Nothing is sent anywhere. <strong>Do not publish this page or the text you paste below</strong>; only the downloaded <code>procedures.data.js</code> goes to the site.</p>
+<p>1. List the documents (title + Google Drive share link, one object per file):</p>
+<textarea id="src" spellcheck="false">[
+  { "title": "2_PIPELINE_PROCEDURES", "url": "https://drive.google.com/drive/folders/1-B4oYfz4VozKeN_aJXWF40jemuuUQAmU?usp=sharing" }
+]</textarea>
+<p>2. Choose the password:</p>
+<p><input type="password" id="pw" autocomplete="new-password"> <input type="password" id="pw2" placeholder="repeat" autocomplete="new-password"></p>
+<p>3. <button id="go">Encrypt and download</button> <span id="out"></span></p>
+<p>4. Put <code>procedures.data.js</code> in <code>projects/pipeline-inspection/procedures/</code>, next to <code>procedures.js</code> (replace the old one). In Drive, use the share link of each file (Viewer).</p>
+<script>
+const toB64=a=>btoa(String.fromCharCode(...new Uint8Array(a)));
+document.getElementById('go').onclick=async()=>{
+  const out=document.getElementById('out'); out.style.color='#b3261e';
+  try{
+    const items=JSON.parse(document.getElementById('src').value);
+    if(!Array.isArray(items)||items.some(i=>!i.title||!i.url)) throw new Error('Each item needs "title" and "url".');
+    const pw=document.getElementById('pw').value;
+    if(pw.length<12) throw new Error('Use at least 12 characters.');
+    if(pw!==document.getElementById('pw2').value) throw new Error('Passwords do not match.');
+    const iter=250000, salt=crypto.getRandomValues(new Uint8Array(16)), iv=crypto.getRandomValues(new Uint8Array(12));
+    const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt']);
+    const data=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify(items)));
+    const pack=JSON.stringify({v:1,iter,salt:toB64(salt),iv:toB64(iv),data:toB64(data)});
+    const blob=new Blob(['// Encrypted document list. Safe to publish.\nwindow.PROCEDURES_PACK = '+pack+';\n'],{type:'text/javascript'});
+    const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='procedures.data.js'; a.click();
+    out.style.color='#2e7d32'; out.textContent='Done: procedures.data.js downloaded.';
+  }catch(e){out.textContent=e.message;}
+};
+</script>
+</body>
+</html>
