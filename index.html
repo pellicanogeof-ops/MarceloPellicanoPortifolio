@@ -7,8 +7,8 @@
     <title>Professional Portfolio</title>
     <link rel="icon" type="image/png" href="logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=8">
-    <link rel="stylesheet" href="carousel.css?v=7">
+    <link rel="stylesheet" href="style.css?v=9">
+    <link rel="stylesheet" href="carousel.css?v=8">
     <link rel="stylesheet" href="about-highlights.css?v=1">
 </head>
 <body>
@@ -85,7 +85,7 @@
                 <div class="carousel-track">
 
                     <!-- Slide 1: the main title (with the logo watermark behind it) -->
-                    <div class="carousel-slide intro-slide">
+                    <div class="carousel-slide intro-slide" data-duration="10000">
                         <div class="intro-content">
                             <span class="hero-label">PROFESSIONAL PORTFOLIO</span>
                             <h1>Geophysics, Hydrography & Geospatial Solutions</h1>
@@ -110,79 +110,25 @@
                         </div>
                     </div>
 
-                    <!-- Services -->
+                    <!-- Services (one slide for the whole section) -->
                     <div class="carousel-slide">
                         <img src="services/Hydrography/images/hydrography-mbes-dam.jpg" alt="Surveyor on a small boat with a multibeam transducer pole" loading="lazy">
                         <div class="carousel-caption">
                             <span class="carousel-tag">SERVICES</span>
-                            <h3>Hydrography</h3>
-                            <p>Hydrographic survey, bathymetric data processing and quality control.</p>
-                            <a class="carousel-link" href="services/Hydrography/hydrography.html">View the service →</a>
-                        </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="services/Geophysics/images/geophysics-seismic-041.jpg" alt="Crew handling a seismic cable on the vessel deck" loading="lazy">
-                        <div class="carousel-caption">
-                            <span class="carousel-tag">SERVICES</span>
-                            <h3>Geophysics</h3>
-                            <p>Geophysical survey, interpretation and data processing.</p>
-                            <a class="carousel-link" href="services/Geophysics/geophysics.html">View the service →</a>
-                        </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="projects/pipeline-inspection/images/NM_Map_Long_View.png" alt="Pipeline route displayed in a mapping software" loading="lazy">
-                        <div class="carousel-caption">
-                            <span class="carousel-tag">SERVICES</span>
-                            <h3>GIS &amp; Mapping</h3>
-                            <p>GIS analysis, spatial data processing and cartographic products.</p>
-                            <a class="carousel-link" href="services/gis-mapping/gis-mapping.html">View the service →</a>
-                        </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="services/data-processing/images/Vessel.jpg" alt="Survey vessel at sea" loading="lazy">
-                        <div class="carousel-caption">
-                            <span class="carousel-tag">SERVICES</span>
-                            <h3>Data Processing</h3>
-                            <p>Automation, quality control and processing workflows using modern tools.</p>
-                            <a class="carousel-link" href="services/data-processing/data-processing.html">View the service →</a>
+                            <h3>Services</h3>
+                            <p>Hydrography, geophysics, GIS &amp; mapping and data processing.</p>
+                            <a class="carousel-link" href="#services">View the services →</a>
                         </div>
                     </div>
 
-                    <!-- Projects -->
+                    <!-- Projects (one slide for the whole section) -->
                     <div class="carousel-slide">
                         <img src="UXO.jpg" alt="UXO clearance project" loading="lazy">
                         <div class="carousel-caption">
                             <span class="carousel-tag">PROJECTS</span>
-                            <h3>UXO Clearance &amp; Removal</h3>
-                            <p>Identification and safe clearance of unexploded ordnance in marine environments.</p>
-                            <a class="carousel-link" href="projects/uxo/uxo.html">View the project →</a>
-                        </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="pipelineinspection.jpg" alt="Pipeline inspection project" loading="lazy">
-                        <div class="carousel-caption">
-                            <span class="carousel-tag">PROJECTS</span>
-                            <h3>Pipeline Inspection</h3>
-                            <p>Detailed surveying and structural integrity assessment for underwater pipelines.</p>
-                            <a class="carousel-link" href="projects/pipeline-inspection/pipeline-inspection.html">View the project →</a>
-                        </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="pre-lay.jpg" alt="Cable lay pre-lay survey" loading="lazy">
-                        <div class="carousel-caption">
-                            <span class="carousel-tag">PROJECTS</span>
-                            <h3>Cable Lay – Pre-lay Survey</h3>
-                            <p>Comprehensive seabed mapping prior to submarine cable installation.</p>
-                            <a class="carousel-link" href="projects/cable-lay/cable-lay.html">View the project →</a>
-                        </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <img src="AUV.jpg" alt="Geophysical AUV project" loading="lazy">
-                        <div class="carousel-caption">
-                            <span class="carousel-tag">PROJECTS</span>
-                            <h3>Geophysical AUV</h3>
-                            <p>Deployment of Autonomous Underwater Vehicles for high-resolution geophysical data acquisition.</p>
-                            <a class="carousel-link" href="projects/auv/auv.html">View the project →</a>
+                            <h3>Projects</h3>
+                            <p>UXO clearance, pipeline inspection, cable lay pre-lay survey and geophysical AUV.</p>
+                            <a class="carousel-link" href="#projects">View the projects →</a>
                         </div>
                     </div>
                 </div>
@@ -365,7 +311,9 @@
 
                 <div class="contact-buttons">
                     <a href="mailto:pelliscan21@gmail.com" class="button button-primary">Send an Email</a>
-                    <a href="https://wa.me/5561999474967" target="_blank" class="button button-secondary">WhatsApp</a>
+                    <a href="https://wa.me/5561999474967" target="_blank" rel="noopener noreferrer" class="button button-secondary">WhatsApp</a>
+                    <a href="https://www.linkedin.com/in/marcelo-pellicano-falleiros-57b810123" target="_blank" rel="noopener noreferrer" class="button button-secondary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+                    <a href="https://www.instagram.com/pelliscan" target="_blank" rel="noopener noreferrer" class="button button-secondary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.7.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.3.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>Instagram</a>
                 </div>
             </div>
         </section>
@@ -378,7 +326,8 @@
         <p>© 2026 Professional Portfolio. All rights reserved.</p>
     </footer>
 
-    <script src="carousel.js?v=6"></script>
+    <script src="i18n.js?v=1"></script>
+    <script src="carousel.js?v=7"></script>
     <script src="academy-survey-animation.js?v=7"></script>
     <script src="about-highlights.js?v=1"></script>
     <script>
@@ -398,12 +347,16 @@
     </script>
     <script>
         // GIS card: the video plays while the mouse is over the card
+        const noHover = window.matchMedia('(hover: none)').matches;
         document.querySelectorAll('.card-video').forEach(v => {
             const card = v.closest('.card');
             card.addEventListener('mouseenter', () => v.play().catch(() => {}));
             card.addEventListener('mouseleave', () => { v.pause(); v.currentTime = 0; });
+            if (noHover && 'IntersectionObserver' in window) {     // phones / tablets: play while visible
+                new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: 0.6 }).observe(v);
+            }
         });
     </script>
-    <script src="nav.js"></script>
+    <script src="nav.js?v=2"></script>
 </body>
 </html>

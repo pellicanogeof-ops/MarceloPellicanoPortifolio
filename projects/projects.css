@@ -99,8 +99,6 @@
     .menu-btn { white-space: nowrap; }
     .breadcrumb { padding: 0 1.25rem; }
     .page-hero h1 { font-size: 1.9rem; }
-    .header-container { flex-direction: column; gap: .75rem; }
-    .nav-links { gap: 1rem; flex-wrap: wrap; justify-content: center; }
 }
 
 /* Procedures: password gate and document viewer */

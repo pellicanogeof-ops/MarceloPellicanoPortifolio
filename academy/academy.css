@@ -105,8 +105,6 @@ a.topic-tab:hover { color: var(--primary-color); }
     .topic-tabs { padding: 0 .5rem; }
     .breadcrumb { padding: 0 1.25rem; }
     .page-hero h1 { font-size: 1.9rem; }
-    .header-container { flex-direction: column; gap: .75rem; }
-    .nav-links { gap: 1rem; flex-wrap: wrap; justify-content: center; }
 }
 
 /* ---------- Tables inside articles ---------- */
