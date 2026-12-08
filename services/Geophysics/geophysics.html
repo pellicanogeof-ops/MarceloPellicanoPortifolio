@@ -7,8 +7,18 @@
     <link rel="icon" type="image/png" href="../../logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <!-- two levels deep (services/xxx/) -->
-    <link rel="stylesheet" href="../../style.css?v=9">
+    <link rel="stylesheet" href="../../style.css?v=10">
     <link rel="stylesheet" href="../../projects/projects.css">
+    <link rel="stylesheet" href="../services-pages.css?v=3">
+    <style>
+        /* centred photo groups (services pages) */
+        .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.4rem; margin: 1.6rem 0 2.6rem !important; }
+        .gallery figure { flex: 0 1 360px; max-width: 100%; margin: 0; text-align: center; }
+        .gallery figure:only-child { flex-basis: 560px; }
+        .gallery img { height: 300px; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+        .gallery figcaption { text-align: center; }
+        @media (max-width: 700px) { .gallery img { height: 240px; } }
+    </style>
 </head>
 <body>
 
@@ -87,21 +97,29 @@
 
             <div class="project-body">
 
-                <section id="memorial">
-                    <h2>Photos</h2>
+                <section>
+                    <h2>Introduction</h2>
+                    <p>Water covers roughly 70% of the Earth's surface, yet most of the sea floor, and what lies beneath it, is still poorly explored. Marine geophysics lets us investigate that unseen ground without drilling at every point.</p>
+                    <p>It is used to understand the seabed and the subsurface for offshore energy, cable and pipeline routes, foundations, hazard assessment, UXO detection and scientific research.</p>
                     <div class="gallery">
                         <figure>
                             <img src="images/geophysics-team-001.jpg" alt="Survey team on the bow of the vessel during a geophysical cruise." loading="lazy">
                             <figcaption>Team on the bow of the survey vessel.</figcaption>
                         </figure>
-                        <figure>
-                            <img src="images/geophysics-coring-021.jpg" alt="Crew member in a hard hat, life vest and mask kneeling on the deck at night next to a white pipe section." loading="lazy">
-                            <figcaption>Preparing equipment on deck during night operations.</figcaption>
-                        </figure>
-                        <figure>
-                            <img src="images/geophysics-coring-022.jpg" alt="Four crew members in hard hats and life vests handling a long white pipe on the deck at night." loading="lazy">
-                            <figcaption>Team handling equipment on deck at night.</figcaption>
-                        </figure>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Methods</h2>
+                    <p>Each method responds to a different physical property of the seabed and the ground below it. They are most useful when combined.</p>
+                    <ul>
+                        <li>Bathymetry: the depth and shape of the seabed.</li>
+                        <li>Sonography (side-scan): the texture of the seabed, such as sand, rock, wrecks and debris.</li>
+                        <li>Seismic and sub-bottom profiling: layers and structures beneath the seabed.</li>
+                        <li>Magnetometry: magnetic anomalies caused by buried metal objects or by geological features.</li>
+                    </ul>
+                    <p>The seismic cable and the hydrophone array in the photos are the equipment used to see below the seabed.</p>
+                    <div class="gallery">
                         <figure>
                             <img src="images/geophysics-seismic-041.jpg" alt="Two crew members on a green deck with a long cream-coloured cable laid out in loops and a white comb-like hydrophone array being carried." loading="lazy">
                             <figcaption>Seismic cable laid out on deck before deployment.</figcaption>
@@ -112,6 +130,28 @@
                         </figure>
                     </div>
                 </section>
+
+                <section>
+                    <h2>Fieldwork and ground-truthing</h2>
+                    <p>Geophysical data gives indirect information, so it is checked against direct observations such as samples taken from the seabed. Careful preparation and handling of equipment on deck, often through night operations, keeps the data reliable and the crew safe.</p>
+                    <div class="gallery">
+                        <figure>
+                            <img src="images/geophysics-coring-021.jpg" alt="Crew member in a hard hat, life vest and mask kneeling on the deck at night next to a white pipe section." loading="lazy">
+                            <figcaption>Preparing equipment on deck during night operations.</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/geophysics-coring-022.jpg" alt="Four crew members in hard hats and life vests handling a long white pipe on the deck at night." loading="lazy">
+                            <figcaption>Team handling equipment on deck at night.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Data interpretation</h2>
+                    <p>Geophysical data does not give answers on its own. A reflector, an anomaly or an acoustic texture only makes sense in the geological setting of the study area, for example the sediment type, the depth of bedrock, faults, gas or buried channels.</p>
+                    <p>Interpretation therefore ties the data to that geological setting and to the ground-truth samples. The result is a model of the seabed and subsurface that engineering and environmental teams can use for their decisions.</p>
+                </section>
+
             </div>
         </div>
     </main>

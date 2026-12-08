@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="../../logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <!-- This page is two levels deep (projects/uxo/), so the site CSS is ../../ -->
-    <link rel="stylesheet" href="../../style.css?v=9">
+    <link rel="stylesheet" href="../../style.css?v=10">
     <link rel="stylesheet" href="../projects.css?v=2">
 </head>
 <body>
@@ -100,7 +100,7 @@
                     <h2>Scope</h2>
 
                     <h3>Overview</h3>
-                    <p>A pre-lay survey provides the seabed information needed to plan a safe and efficient submarine cable installation. This project covered the survey of the proposed route for <mark class="todo">[cable name / purpose]</mark> in <mark class="todo">[project area / region]</mark> for <mark class="todo">[client]</mark>.</p>
+                    <p>A pre-lay survey provides the relevant seabed information needed to plan a safe and efficient submarine cable installation, so that debris can be removed or the cable route reconsidered based on the characteristics of the seafloor.</p>
 
                     <h3>Objectives</h3>
                     <ul>
@@ -113,7 +113,7 @@
                     <h3>Scope of work</h3>
                     <ul>
                         <li>Route planning and review of desktop study data.</li>
-                        <li>Geophysical and hydrographic acquisition using <mark class="todo">[multibeam echosounder / side-scan sonar / sub-bottom profiler / magnetometer]</mark>.</li>
+                        <li>Geophysical and hydrographic acquisition.</li>
                         <li>Data processing and quality control.</li>
                         <li>Seabed classification and interpretation of geological features.</li>
                         <li>Target identification, including potential UXO and debris.</li>
@@ -126,11 +126,10 @@
                         <li>Contact and target lists.</li>
                         <li>Route position list (RPL) and alignment charts.</li>
                         <li>Technical survey report.</li>
-                        <li><mark class="todo">[Other deliverables]</mark></li>
                     </ul>
 
                     <h3>Safety and compliance</h3>
-                    <p>All operations followed approved procedures, with risk assessment and permits in place before survey work. The safety of personnel, vessels and the environment was the first priority.</p>
+                    <p>All operations followed approved procedures, with risk assessment and permits in place before survey work. The safety of personnel, vessels and the environment was the priority.</p>
                 </section>
 
                 <!-- PHOTOS -->
@@ -151,7 +150,22 @@
                 <!-- PROCEDURES -->
                 <section id="procedures" role="tabpanel" aria-labelledby="tab-procedures" hidden>
                     <h2>Procedures</h2>
-                    <div class="coming-soon">Procedures will be added soon.</div>
+
+                    <div id="proc-gate" class="proc-gate">
+                        <p>These procedures belong to a confidential and private library. Enter the correct password to view them.</p>
+                        <form id="proc-form" autocomplete="off">
+                            <label for="proc-pass">Password</label>
+                            <input type="password" id="proc-pass" required autocomplete="off">
+                            <button type="submit" class="button button-primary">Unlock</button>
+                        </form>
+                        <p id="proc-msg" class="proc-msg" role="alert"></p>
+                    </div>
+
+                    <div id="proc-docs" hidden>
+                        <p class="proc-bar"><button type="button" id="proc-lock" class="proc-link">Lock</button></p>
+                        <ul id="proc-list" class="proc-list"></ul>
+                        
+                    </div>
                 </section>
 
             </div>
@@ -183,6 +197,8 @@
         const initial = location.hash.slice(1);
         if (sections.includes(initial)) show(initial, false);
     </script>
+    <script src="procedures/procedures.data.js"></script>
+    <script src="procedures/procedures.js"></script>
     <script src="../../nav.js?v=2"></script>
 </body>
 </html>

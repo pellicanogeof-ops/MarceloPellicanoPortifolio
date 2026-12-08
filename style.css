@@ -484,6 +484,11 @@ h2 {
 
 
 
+/* The wide Academy panel opens towards the right so it is never cut off by the left edge of the screen */
+@media (min-width: 1001px) {
+    .nav-links .submenu:has(> .submenu-panel:not(.submenu-panel-single)) { right: auto; left: 0; }
+}
+
 /* Services / Projects dropdowns: single-column panels */
 @media (min-width: 1001px) {
     .submenu-panel-single { grid-template-columns: 1fr; min-width: 270px; gap: 0; }

@@ -7,8 +7,18 @@
     <link rel="icon" type="image/png" href="../../logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <!-- two levels deep (services/xxx/) -->
-    <link rel="stylesheet" href="../../style.css?v=9">
+    <link rel="stylesheet" href="../../style.css?v=10">
     <link rel="stylesheet" href="../../projects/projects.css">
+    <link rel="stylesheet" href="../services-pages.css?v=3">
+    <style>
+        /* centred photo groups (services pages) */
+        .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.4rem; margin: 1.6rem 0 2.6rem !important; }
+        .gallery figure { flex: 0 1 360px; max-width: 100%; margin: 0; text-align: center; }
+        .gallery figure:only-child { flex-basis: 560px; }
+        .gallery img { height: 300px; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+        .gallery figcaption { text-align: center; }
+        @media (max-width: 700px) { .gallery img { height: 240px; } }
+    </style>
 </head>
 <body>
 
@@ -86,6 +96,27 @@
         <div class="project-layout" style="grid-template-columns:minmax(0,1fr)">
 
             <div class="project-body">
+
+                <section>
+                    <h2>Introduction</h2>
+                    <p>Subsea assets such as pipelines, cables, structures and foundations are exposed to currents, scour, sediment movement, corrosion and third-party damage. Keeping them safe over their whole life depends on repeated inspection and on reliable data analysis.</p>
+                    <p>Data processing turns raw survey and inspection data into evidence that integrity and engineering teams can trust.</p>
+                </section>
+
+                <section>
+                    <h2>What the service covers</h2>
+                    <ul>
+                        <li>Data quality control and automation of repeatable processing workflows.</li>
+                        <li>Processing of bathymetric, side-scan, magnetic and inspection data, as the project requires.</li>
+                        <li>Comparison between survey campaigns, for example seabed change, exposure of pipelines and cables, free spans and anomalies along the route.</li>
+                        <li>Clear deliverables such as maps, charts and reports, so that other disciplines can act on the findings.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Why it matters</h2>
+                    <p>Good data analysis supports decisions on whether to keep monitoring, repair or intervene. It helps avoid both unnecessary cost and missed risk, and it gives the engineering teams a common, traceable basis for their work.</p>
+                </section>
 
                 <section id="memorial">
                     <h2>Photos</h2>

@@ -7,8 +7,14 @@
     <link rel="icon" type="image/png" href="../../logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <!-- This page is two levels deep (projects/uxo/), so the site CSS is ../../ -->
-    <link rel="stylesheet" href="../../style.css?v=9">
+    <link rel="stylesheet" href="../../style.css?v=10">
     <link rel="stylesheet" href="../projects.css?v=2">
+    <style>
+        .uxo-gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.4rem; }
+        .uxo-gallery figure { flex: 0 1 320px; max-width: 100%; text-align: center; }
+        .uxo-gallery img, .uxo-gallery video { width: 100%; height: auto; max-height: 520px; object-fit: contain; background: #1f2328; border-radius: 6px; border: 1px solid var(--border-color); cursor: default; }
+        .uxo-gallery figcaption { text-align: center; }
+    </style>
 </head>
 <body>
 
@@ -100,7 +106,7 @@
                     <h2>Scope</h2>
 
                     <h3>Overview</h3>
-                    <p>Unexploded ordnance (UXO) in the marine environment is a safety risk to offshore construction, dredging, cable and pipeline installation, and vessel operations. This project covered the identification and safe management of potential UXO on the seabed in <mark class="todo">[project area / region]</mark>, supporting <mark class="todo">[client / type of development]</mark> ahead of <mark class="todo">[dredging / cable lay / construction works]</mark>.</p>
+                    <p>Unexploded ordnance (UXO) in the marine environment is a safety risk to offshore construction, dredging, cable and pipeline installation, and vessel operations. The first scope of work that is usually carried out is a pre-lay geophysical survey to locate magnetic targets in the areas of interest. Once the results of this survey are ready, removal and clearance work is conducted to properly investigate the nature of each magnetic target, so that the right decisions can be made once the specialist identifies a potential UXO.</p>
 
                     <h3>Objectives</h3>
                     <ul>
@@ -113,10 +119,10 @@
                     <h3>Scope of work</h3>
                     <ul>
                         <li>Planning of the survey, including review of historical data and risk assessment.</li>
-                        <li>Marine geophysical acquisition using <mark class="todo">[magnetometer / multibeam echosounder / side-scan sonar / sub-bottom profiler]</mark>.</li>
+                        <li>Marine geophysical acquisition.</li>
                         <li>Data processing and quality control.</li>
                         <li>Target picking, interpretation and classification, and creation of the target list.</li>
-                        <li>Identification and verification of targets, using <mark class="todo">[ROV / diver / other method]</mark>.</li>
+                        <li>Identification and verification of targets.</li>
                         <li>Support to licensed specialists for the clearance or removal of confirmed items.</li>
                         <li>Reporting and final deliverables.</li>
                     </ul>
@@ -126,20 +132,30 @@
                         <li>Target lists and positions.</li>
                         <li>Charts and maps of the survey area.</li>
                         <li>Processed datasets and technical reports.</li>
-                        <li><mark class="todo">[Other deliverables for your projects.]</mark></li>
                     </ul>
 
                     <h3>Safety and compliance</h3>
-                    <p>All work followed established safety procedures, with risk assessment and permits in place before operations began. The safety of personnel, vessels and the environment was the first priority throughout.</p>
+                    <p>All work followed established safety procedures, with risk assessment and permits in place before operations began. The safety of personnel, vessels and the environment was the priority throughout.</p>
                 </section>
 
                 <!-- PHOTOS -->
                 <section id="photos" role="tabpanel" aria-labelledby="tab-photos" hidden>
                     <h2>Photos</h2>
-                    <div class="gallery">
+                    <div class="gallery uxo-gallery">
                         <figure>
                             <img src="images/IIWorld_War_Aircraft.png" alt="Yellow grab lifting aircraft wreckage on deck with the sea in the background">
                             <figcaption>World War II aircraft wreckage lifted on board with a grab.</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="images/Operating_cranes.jpg" alt="White vessel cranes over the side of a ship at sea, with a yellow tool hanging from the crane over the water" loading="lazy">
+                            <figcaption>Cranes operating on the vessel deck during offshore work.</figcaption>
+                        </figure>
+                        <figure>
+                            <video controls playsinline preload="metadata" poster="images/Magnetic_Target_Removed_from_Seabed.jpg" aria-label="Video: magnetic target removed from the seabed">
+                                <source src="images/Magnetic_Target_Removed_from_Seabed.mp4" type="video/mp4">
+                                Your browser does not support the video tag. <a href="images/Magnetic_Target_Removed_from_Seabed.mp4">Download the video</a>.
+                            </video>
+                            <figcaption>Magnetic target removed from the seabed.</figcaption>
                         </figure>
                     </div>
 
@@ -156,7 +172,22 @@
                 <!-- PROCEDURES -->
                 <section id="procedures" role="tabpanel" aria-labelledby="tab-procedures" hidden>
                     <h2>Procedures</h2>
-                    <div class="coming-soon">Procedures will be added soon.</div>
+
+                    <div id="proc-gate" class="proc-gate">
+                        <p>These procedures belong to a confidential and private library. Enter the correct password to view them.</p>
+                        <form id="proc-form" autocomplete="off">
+                            <label for="proc-pass">Password</label>
+                            <input type="password" id="proc-pass" required autocomplete="off">
+                            <button type="submit" class="button button-primary">Unlock</button>
+                        </form>
+                        <p id="proc-msg" class="proc-msg" role="alert"></p>
+                    </div>
+
+                    <div id="proc-docs" hidden>
+                        <p class="proc-bar"><button type="button" id="proc-lock" class="proc-link">Lock</button></p>
+                        <ul id="proc-list" class="proc-list"></ul>
+                        
+                    </div>
                 </section>
 
             </div>
@@ -188,6 +219,8 @@
         const initial = location.hash.slice(1);
         if (sections.includes(initial)) show(initial, false);
     </script>
+    <script src="procedures/procedures.data.js"></script>
+    <script src="procedures/procedures.js"></script>
     <script src="../../nav.js?v=2"></script>
 </body>
 </html>

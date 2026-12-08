@@ -7,8 +7,18 @@
     <link rel="icon" type="image/png" href="../../logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <!-- two levels deep (services/xxx/) -->
-    <link rel="stylesheet" href="../../style.css?v=9">
+    <link rel="stylesheet" href="../../style.css?v=10">
     <link rel="stylesheet" href="../../projects/projects.css">
+    <link rel="stylesheet" href="../services-pages.css?v=3">
+    <style>
+        /* centred photo groups (services pages) */
+        .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.4rem; margin: 1.6rem 0 2.6rem !important; }
+        .gallery figure { flex: 0 1 360px; max-width: 100%; margin: 0; text-align: center; }
+        .gallery figure:only-child { flex-basis: 560px; }
+        .gallery img { height: 300px; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+        .gallery figcaption { text-align: center; }
+        @media (max-width: 700px) { .gallery img { height: 240px; } }
+    </style>
 </head>
 <body>
 
@@ -87,13 +97,29 @@
 
             <div class="project-body">
 
-                <section id="memorial">
-                    <h2>Photos</h2>
+                <section>
+                    <h2>Introduction</h2>
+                    <p>Hydrography is the science of measuring and describing the physical features of the sea floor and coastal waters: depth, the shape of the seabed, the position of hazards, tides and currents. Its first goal is the safety of navigation. Every nautical chart that a ship relies on comes from hydrographic surveys.</p>
+                    <p>Hydrographic data also supports the design of ports and waterways, dredging, offshore construction, cable and pipeline routing, coastal engineering and environmental management.</p>
                     <div class="gallery">
                         <figure>
                             <img src="images/hydrography-sunset.jpg" alt="Sun setting on the horizon over a calm sea." loading="lazy">
                             <figcaption>Sunset at sea during survey operations.</figcaption>
                         </figure>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>What a hydrographic survey involves</h2>
+                    <p>A modern survey combines several measurements that are processed together into a reliable model of the seabed.</p>
+                    <ul>
+                        <li>Depth coverage with a multibeam echosounder, which measures many depths across a swath beneath the vessel.</li>
+                        <li>Sound velocity profiles, which correct the acoustic data for the changing speed of sound in the water.</li>
+                        <li>Precise positioning and motion correction, so that every sounding has an accurate position and depth.</li>
+                        <li>Tide observations or models, so that depths refer to the chart datum.</li>
+                        <li>Processing and quality control, which turn raw soundings into a clean bathymetric surface and charting products.</li>
+                    </ul>
+                    <div class="gallery">
                         <figure>
                             <img src="images/hydrography-mbes-dam.jpg" alt="Person on a small survey boat next to a multibeam echosounder head mounted on a pole." loading="lazy">
                             <figcaption>Multibeam echosounder mounted on a small survey boat.</figcaption>
@@ -102,12 +128,32 @@
                             <img src="images/hydrography-svp-probe.jpg" alt="Sound velocity probe fixed to a metal frame with clamps and cable ties." loading="lazy">
                             <figcaption>Sound velocity probe prepared for a profile measurement.</figcaption>
                         </figure>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Ports, terminals and waterways</h2>
+                    <p>In ports and terminals, depth accuracy decides the safe draught of ships, so surveys here are repeated and checked carefully. The same methods are used in open water, in rivers and in dredging projects.</p>
+                    <div class="gallery">
                         <figure>
                             <img src="images/hydrography-harbour.jpg" alt="Container terminal with large cranes and a ship alongside, seen from the water." loading="lazy">
                             <figcaption>Container terminal seen from the water.</figcaption>
                         </figure>
                     </div>
                 </section>
+
+                <section>
+                    <h2>Brazilian Navy (DHN): hydrographic surveys and nautical chart updating</h2>
+                    <p>In Brazil, the Navy's Directorate of Hydrography and Navigation (DHN) is responsible for the nautical charts and publications issued by the country. It authorizes and controls the hydrographic surveys carried out in Brazilian Jurisdictional Waters by organizations that do not belong to the Navy. The rules are set out in NORMAM-501/DHN, which replaced NORMAM-25/DHN. The Hydrography Centre of the Navy (CHM) receives and keeps the data from these surveys.</p>
+                    <h3>Survey categories</h3>
+                    <ul>
+                        <li>Category A (Alfa): surveys that must fully meet the technical specifications of the standard. Their data can be used to update nautical charts and for the other purposes listed in the standard.</li>
+                        <li>Category B (Bravo): surveys that are not intended to update nautical charts. The Hydrography Centre does not use them for that purpose.</li>
+                    </ul>
+                    <p>Data sent to the Hydrography Centre can only be used by the Centre itself to update nautical charts. Chart users also receive corrections through the fortnightly bulletin Avisos aos Navegantes (Notices to Mariners).</p>
+                    <p>The technical specifications follow international hydrographic standards. Before any survey, check the current text of the standard and the authorization requirements with the Navy.</p>
+                </section>
+
             </div>
         </div>
     </main>
