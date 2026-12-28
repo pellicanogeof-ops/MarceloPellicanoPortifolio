@@ -95,21 +95,136 @@
             <nav class="toc" aria-label="On this page">
                 <p class="toc-title">On this page</p>
                 <ol>
-                    <li><a href="#introduction">1. Introduction</a></li>
-                    <li><a href="#target-strength">2. Target Strength</a></li>
-                    <li><a href="#quality-codes">3. Quality Codes</a></li>
-                    <li><a href="#display">4. Reading the Display</a></li>
+                    <li><a href="#magnetic-method">1. The Magnetic Method</a></li>
+                    <li><a href="#magnetometers">2. How Marine Magnetometers Measure</a></li>
+                    <li><a href="#gradiometers">3. Gradiometers</a></li>
+                    <li><a href="#introduction">4. The Pipetracker (Active Method)</a></li>
+                    <li><a href="#target-strength">5. Target Strength</a></li>
+                    <li><a href="#quality-codes">6. Quality Codes</a></li>
+                    <li><a href="#display">7. Reading the Display</a></li>
                 </ol>
             </nav>
 
             <article class="article">
-                <h2>How a Pipetracker Works</h2>
+                <h2>Magnetic Methods</h2>
                 <p class="topic-sub">Magnetic Systems</p>
 
                 <section class="chapter">
-                    <h3 id="introduction">1. Introduction</h3>
+                    <h3 id="magnetic-method">1. The Magnetic Method</h3>
 
-                    <p>The method works by using a magnetic field produced by current pulses in a number of search coils, usually 3, creating a field around a conductive target such as a pipeline.</p>
+                    <p>Magnetic surveying measures the strength of the Earth’s magnetic field and looks for small local changes in it, called anomalies. Over the globe the field ranges from roughly 25,000 to 65,000 nanotesla (nT), and the anomalies caused by a single buried object are often only a few nT to a few hundred nT. The method is passive: the instrument transmits nothing and only records the field that is already there.</p>
+
+                    <p>Anomalies appear because some materials are magnetized differently from their surroundings. In the marine environment the main sources are ferrous objects, such as pipelines, anchors, wrecks and unexploded ordnance (UXO), and geological bodies, such as volcanic rocks. Their magnetization has two parts: an induced part, created by the Earth’s field itself and proportional to the magnetic susceptibility of the material, and a remanent part, which the material keeps from its own history. Together they make the body behave like a small magnet that adds its own field to the Earth’s field.</p>
+
+                    <p>The size of the anomaly depends on the amount of ferrous material, on its magnetization and orientation, and strongly on the distance to the sensor: the field of a compact source falls off with the cube of the distance. A small target is therefore only detected when the sensor is close to it, which is why marine magnetometers are towed or flown near the seabed. The shape of the anomaly, usually a positive and a negative lobe, also depends on the latitude of the survey, because it changes the direction of the Earth’s field (Figure 1).</p>
+
+                    <figure>
+                        <svg viewBox="0 0 760 330" role="img" aria-label="Schematic of a towed magnetometer passing over a buried ferrous target, with the resulting magnetic anomaly profile above" style="width:100%;height:auto;max-width:760px">
+  <rect x="0" y="0" width="760" height="330" rx="8" fill="#f4f8fc"/>
+  <text x="30" y="26" font-size="14" font-weight="700" fill="#0b2b57">Total field profile (nT)</text>
+  <line x1="40" y1="78" x2="720" y2="78" stroke="#8aa0b8" stroke-dasharray="5 5"/>
+  <text x="724" y="82" font-size="12" fill="#5a6f86" text-anchor="end" transform="translate(0,-8)">Background field</text>
+  <path d="M40.0,79.0 L45.7,79.1 L51.3,79.1 L57.0,79.2 L62.7,79.2 L68.3,79.3 L74.0,79.4 L79.7,79.4 L85.3,79.5 L91.0,79.6 L96.7,79.7 L102.3,79.8 L108.0,79.9 L113.7,80.0 L119.3,80.2 L125.0,80.3 L130.7,80.5 L136.3,80.6 L142.0,80.8 L147.7,81.0 L153.3,81.2 L159.0,81.5 L164.7,81.7 L170.3,82.0 L176.0,82.3 L181.7,82.6 L187.3,83.0 L193.0,83.4 L198.7,83.9 L204.3,84.4 L210.0,84.9 L215.7,85.5 L221.3,86.2 L227.0,86.9 L232.7,87.8 L238.3,88.7 L244.0,89.7 L249.7,90.8 L255.3,92.1 L261.0,93.4 L266.7,94.9 L272.3,96.6 L278.0,98.3 L283.7,100.2 L289.3,102.2 L295.0,104.3 L300.7,106.3 L306.3,108.2 L312.0,109.8 L317.7,110.9 L323.3,111.2 L329.0,110.5 L334.7,108.2 L340.3,104.0 L346.0,97.5 L351.7,88.6 L357.3,77.5 L363.0,64.5 L368.7,50.8 L374.3,37.5 L380.0,26.0 L385.7,17.6 L391.3,12.9 L397.0,12.0 L402.7,14.5 L408.3,19.5 L414.0,26.1 L419.7,33.5 L425.3,40.8 L431.0,47.7 L436.7,53.9 L442.3,59.3 L448.0,63.7 L453.7,67.4 L459.3,70.4 L465.0,72.8 L470.7,74.7 L476.3,76.1 L482.0,77.2 L487.7,78.1 L493.3,78.7 L499.0,79.2 L504.7,79.6 L510.3,79.8 L516.0,80.0 L521.7,80.1 L527.3,80.1 L533.0,80.1 L538.7,80.1 L544.3,80.1 L550.0,80.1 L555.7,80.0 L561.3,80.0 L567.0,79.9 L572.7,79.8 L578.3,79.8 L584.0,79.7 L589.7,79.6 L595.3,79.5 L601.0,79.5 L606.7,79.4 L612.3,79.4 L618.0,79.3 L623.7,79.2 L629.3,79.2 L635.0,79.1 L640.7,79.1 L646.3,79.0 L652.0,79.0 L657.7,79.0 L663.3,78.9 L669.0,78.9 L674.7,78.8 L680.3,78.8 L686.0,78.8 L691.7,78.7 L697.3,78.7 L703.0,78.7 L708.7,78.6 L714.3,78.6 L720.0,78.6" fill="none" stroke="#e8890c" stroke-width="3"/>
+  <line x1="380" y1="30" x2="380" y2="310" stroke="#c9d6e3" stroke-dasharray="2 5"/>
+  <path d="M0 232 Q190 218 380 232 T760 228 L760 330 L0 330 Z" fill="#c8b48e"/>
+  <path d="M0 232 Q190 218 380 232 T760 228" fill="none" stroke="#7a6a48" stroke-width="2"/>
+  <text x="30" y="318" font-size="13" fill="#4d4128">Seabed</text>
+  <ellipse cx="380" cy="258" rx="24" ry="11" fill="#3a3a3a"/>
+  <text x="380" y="292" font-size="13" fill="#2b2b2b" text-anchor="middle">Buried ferrous target</text>
+  <g fill="none" stroke="#0a7ea4" stroke-width="1.4" stroke-dasharray="5 4">
+    <ellipse cx="380" cy="258" rx="58" ry="34"/><ellipse cx="380" cy="258" rx="96" ry="62"/><ellipse cx="380" cy="258" rx="140" ry="90"/>
+  </g>
+  <path d="M120 165 L640 165" stroke="#0b2b57" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <path d="M640 165 l-9 -5 v10 z" fill="#0b2b57"/>
+  <text x="640" y="150" font-size="12" fill="#0b2b57" text-anchor="end">Survey line</text>
+  <ellipse cx="250" cy="165" rx="14" ry="6" fill="#e8890c"/>
+  <text x="250" y="187" font-size="13" fill="#0b2b57" text-anchor="middle">Sensor</text>
+</svg>
+                        <figcaption>Figure 1 – Schematic total field profile recorded by a magnetometer passing over a buried ferrous target. The dashed curves are the field lines of the target. The profile is illustrative, not real data.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="magnetometers">2. How Marine Magnetometers Measure</h3>
+
+                    <p>Most marine magnetometers record the total field, that is, the magnitude of the field at the sensor, without its direction. What the instrument measures is the sum of the Earth’s field and the field of any nearby magnetized source. When the sensor passes a target, the small field of that target adds to the Earth’s field and the reading changes. The survey is the record of that response along the track.</p>
+
+                    <p>The measurement uses a property of atoms in a magnetic field: their spins precess at a frequency, called the Larmor frequency, that is exactly proportional to the field strength. Counting this frequency gives the field. The main sensor types differ in the atoms they use and in how they are prepared:</p>
+
+                    <ul>
+                        <li><strong>Proton precession.</strong> A coil first creates a strong field that aligns the protons of a liquid rich in hydrogen. When it is switched off the protons precess around the Earth’s field, at about 42.58 Hz per µT, and the coil records that frequency. It is simple and robust, but the sampling is slow.</li>
+                        <li><strong>Overhauser.</strong> It works like the proton magnetometer, but the signal is strengthened by a radio frequency field and free radicals in the liquid. It samples faster, with lower noise and lower power.</li>
+                        <li><strong>Optically pumped (caesium or potassium).</strong> Light is used to prepare the atoms of an alkali metal vapour, and the sensor detects the resonance of their electron spins, about 3.5 Hz per nT for caesium. It has the highest sensitivity and sampling rate, and is the usual choice for detecting small targets, but some sensors have orientation dead zones.</li>
+                        <li><strong>Fluxgate.</strong> It measures the field component along each of its three axes, so it gives the direction as well. It is less sensitive for total field surveys, but is small enough to be fitted on AUVs and ROVs.</li>
+                    </ul>
+
+                    <p>The sensor is normally installed in a towfish, towed far behind the vessel so that the steel of the ship does not disturb the readings, and flown as close to the seabed as safety allows. It can also be mounted on an ROV or an AUV. Positioning has to account for the distance between the vessel and the towfish (layback). Slow changes in the Earth’s field during the day, the diurnal variation, are removed using a base station on shore, or by using a gradiometer, as explained in the next chapter.</p>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="gradiometers">3. Gradiometers</h3>
+
+                    <p>A gradiometer uses two (or more) magnetometers separated by a fixed distance, the baseline d, and records the difference between them. In a total field gradiometer the output is the gradient of the field between the two sensors:</p>
+
+                    <div class="equation">Gradient (nT/m) = ( B1 − B2 ) / d</div>
+
+                    <p>The principle is that the regional field and its slow changes are almost the same at both sensors, so they cancel when the readings are subtracted. A nearby source is different: its field decays quickly with distance, so it affects the closer sensor more than the other, and the difference remains. Figure 2 shows this: both records contain the same slow drift, but only the gradient keeps the anomaly.</p>
+
+                    <figure>
+                        <svg viewBox="0 0 760 300" role="img" aria-label="Two magnetometers separated by a baseline d; the same slow field change appears in both records and cancels in the difference, which keeps the local anomaly" style="width:100%;height:auto;max-width:760px">
+  <rect x="0" y="0" width="760" height="300" rx="8" fill="#f4f8fc"/>
+  <ellipse cx="160" cy="100" rx="13" ry="6" fill="#e8890c"/><text x="160" y="82" font-size="13" fill="#0b2b57" text-anchor="middle">Sensor 1</text>
+  <ellipse cx="50" cy="100" rx="13" ry="6" fill="#e8890c"/><text x="50" y="82" font-size="13" fill="#0b2b57" text-anchor="middle">Sensor 2</text>
+  <line x1="50" y1="100" x2="160" y2="100" stroke="#8aa0b8" stroke-dasharray="3 4"/>
+  <line x1="50" y1="132" x2="160" y2="132" stroke="#0b2b57" stroke-width="1.5"/>
+  <path d="M50 132 l8 -4 v8 z M160 132 l-8 -4 v8 z" fill="#0b2b57"/>
+  <text x="105" y="152" font-size="13" fill="#0b2b57" text-anchor="middle">Baseline d</text>
+  <path d="M60 188 H200" stroke="#5a6f86" stroke-width="1.4"/><path d="M200 188 l-8 -4 v8 z" fill="#5a6f86"/>
+  <text x="60" y="206" font-size="12" fill="#5a6f86">Direction of travel</text>
+  <text x="270" y="22" font-size="13" font-weight="700" fill="#0b2b57">Sensor 1: total field</text>
+  <path d="M270.0,66.3 L273.8,66.3 L277.7,66.3 L281.5,66.3 L285.3,66.2 L289.2,66.2 L293.0,66.2 L296.8,66.2 L300.7,66.3 L304.5,66.3 L308.3,66.3 L312.2,66.4 L316.0,66.4 L319.8,66.5 L323.7,66.5 L327.5,66.6 L331.3,66.7 L335.2,66.9 L339.0,67.0 L342.8,67.2 L346.7,67.4 L350.5,67.6 L354.3,67.9 L358.2,68.1 L362.0,68.5 L365.8,68.9 L369.7,69.3 L373.5,69.8 L377.3,70.3 L381.2,70.9 L385.0,71.6 L388.8,72.4 L392.7,73.3 L396.5,74.2 L400.3,75.3 L404.2,76.4 L408.0,77.6 L411.8,78.9 L415.7,80.2 L419.5,81.5 L423.3,82.6 L427.2,83.4 L431.0,83.9 L434.8,83.7 L438.7,82.5 L442.5,80.2 L446.3,76.3 L450.2,70.8 L454.0,63.7 L457.8,55.2 L461.7,45.9 L465.5,36.7 L469.3,28.6 L473.2,22.5 L477.0,18.9 L480.8,18.0 L484.7,19.4 L488.5,22.7 L492.3,27.0 L496.2,31.9 L500.0,36.8 L503.8,41.3 L507.7,45.3 L511.5,48.8 L515.3,51.6 L519.2,53.9 L523.0,55.8 L526.8,57.2 L530.7,58.3 L534.5,59.1 L538.3,59.8 L542.2,60.2 L546.0,60.5 L549.8,60.7 L553.7,60.8 L557.5,60.9 L561.3,60.9 L565.2,60.9 L569.0,60.8 L572.8,60.7 L576.7,60.7 L580.5,60.6 L584.3,60.4 L588.2,60.3 L592.0,60.2 L595.8,60.1 L599.7,60.0 L603.5,59.8 L607.3,59.7 L611.2,59.6 L615.0,59.5 L618.8,59.4 L622.7,59.2 L626.5,59.1 L630.3,59.0 L634.2,58.9 L638.0,58.8 L641.8,58.7 L645.7,58.6 L649.5,58.5 L653.3,58.3 L657.2,58.2 L661.0,58.1 L664.8,58.0 L668.7,57.9 L672.5,57.8 L676.3,57.7 L680.2,57.6 L684.0,57.6 L687.8,57.5 L691.7,57.4 L695.5,57.3 L699.3,57.2 L703.2,57.1 L707.0,57.0 L710.8,56.9 L714.7,56.8 L718.5,56.7 L722.3,56.6 L726.2,56.6 L730.0,56.5" fill="none" stroke="#0a7ea4" stroke-width="2.6"/>
+  <text x="270" y="108" font-size="13" font-weight="700" fill="#0b2b57">Sensor 2: total field</text>
+  <path d="M270.0,135.9 L273.8,135.9 L277.7,135.8 L281.5,135.8 L285.3,135.7 L289.2,135.7 L293.0,135.7 L296.8,135.6 L300.7,135.6 L304.5,135.5 L308.3,135.5 L312.2,135.5 L316.0,135.5 L319.8,135.5 L323.7,135.4 L327.5,135.4 L331.3,135.4 L335.2,135.4 L339.0,135.5 L342.8,135.5 L346.7,135.5 L350.5,135.5 L354.3,135.6 L358.2,135.6 L362.0,135.7 L365.8,135.8 L369.7,135.9 L373.5,136.0 L377.3,136.1 L381.2,136.3 L385.0,136.5 L388.8,136.7 L392.7,136.9 L396.5,137.2 L400.3,137.5 L404.2,137.9 L408.0,138.3 L411.8,138.8 L415.7,139.3 L419.5,139.9 L423.3,140.5 L427.2,141.3 L431.0,142.1 L434.8,143.0 L438.7,144.0 L442.5,145.1 L446.3,146.3 L450.2,147.5 L454.0,148.8 L457.8,150.1 L461.7,151.3 L465.5,152.3 L469.3,153.0 L473.2,153.1 L477.0,152.3 L480.8,150.6 L484.7,147.4 L488.5,142.6 L492.3,136.2 L496.2,128.2 L500.0,119.2 L503.8,109.8 L507.7,101.2 L511.5,94.1 L515.3,89.3 L519.2,87.3 L523.0,87.7 L526.8,90.3 L530.7,94.2 L534.5,99.0 L538.3,103.9 L542.2,108.6 L546.0,112.9 L549.8,116.6 L553.7,119.7 L557.5,122.2 L561.3,124.2 L565.2,125.8 L569.0,127.1 L572.8,128.0 L576.7,128.7 L580.5,129.2 L584.3,129.6 L588.2,129.8 L592.0,130.0 L595.8,130.1 L599.7,130.1 L603.5,130.1 L607.3,130.0 L611.2,130.0 L615.0,129.9 L618.8,129.8 L622.7,129.7 L626.5,129.6 L630.3,129.5 L634.2,129.3 L638.0,129.2 L641.8,129.1 L645.7,129.0 L649.5,128.8 L653.3,128.7 L657.2,128.6 L661.0,128.5 L664.8,128.4 L668.7,128.3 L672.5,128.1 L676.3,128.0 L680.2,127.9 L684.0,127.8 L687.8,127.7 L691.7,127.6 L695.5,127.5 L699.3,127.4 L703.2,127.3 L707.0,127.2 L710.8,127.1 L714.7,127.0 L718.5,126.9 L722.3,126.8 L726.2,126.7 L730.0,126.6" fill="none" stroke="#0a7ea4" stroke-width="2.6"/>
+  <text x="270" y="186" font-size="13" font-weight="700" fill="#b25f00">Gradient = (Sensor 1 − Sensor 2) / d</text>
+  <line x1="270" y1="244" x2="730" y2="244" stroke="#8aa0b8" stroke-dasharray="5 5"/>
+  <path d="M270.0,244.3 L273.8,244.4 L277.7,244.4 L281.5,244.4 L285.3,244.5 L289.2,244.5 L293.0,244.5 L296.8,244.6 L300.7,244.6 L304.5,244.7 L308.3,244.7 L312.2,244.8 L316.0,244.8 L319.8,244.9 L323.7,245.0 L327.5,245.1 L331.3,245.2 L335.2,245.3 L339.0,245.4 L342.8,245.5 L346.7,245.7 L350.5,245.9 L354.3,246.0 L358.2,246.3 L362.0,246.5 L365.8,246.8 L369.7,247.1 L373.5,247.4 L377.3,247.8 L381.2,248.2 L385.0,248.6 L388.8,249.1 L392.7,249.7 L396.5,250.3 L400.3,251.0 L404.2,251.7 L408.0,252.4 L411.8,253.1 L415.7,253.8 L419.5,254.4 L423.3,254.9 L427.2,255.0 L431.0,254.6 L434.8,253.6 L438.7,251.7 L442.5,248.6 L446.3,244.0 L450.2,238.0 L454.0,230.4 L457.8,221.5 L461.7,212.1 L465.5,203.0 L469.3,195.1 L473.2,189.5 L477.0,186.9 L480.8,187.7 L484.7,191.8 L488.5,199.0 L492.3,208.8 L496.2,220.3 L500.0,232.8 L503.8,245.3 L507.7,256.8 L511.5,266.2 L515.3,273.1 L519.2,277.0 L523.0,278.2 L526.8,277.2 L530.7,274.7 L534.5,271.2 L538.3,267.3 L542.2,263.4 L546.0,259.9 L549.8,256.7 L553.7,254.1 L557.5,251.8 L561.3,250.0 L565.2,248.5 L569.0,247.4 L572.8,246.5 L576.7,245.7 L580.5,245.2 L584.3,244.8 L588.2,244.4 L592.0,244.2 L595.8,244.0 L599.7,243.9 L603.5,243.8 L607.3,243.7 L611.2,243.7 L615.0,243.6 L618.8,243.6 L622.7,243.6 L626.5,243.6 L630.3,243.6 L634.2,243.6 L638.0,243.6 L641.8,243.6 L645.7,243.6 L649.5,243.6 L653.3,243.7 L657.2,243.7 L661.0,243.7 L664.8,243.7 L668.7,243.7 L672.5,243.7 L676.3,243.7 L680.2,243.8 L684.0,243.8 L687.8,243.8 L691.7,243.8 L695.5,243.8 L699.3,243.8 L703.2,243.8 L707.0,243.8 L710.8,243.8 L714.7,243.8 L718.5,243.9 L722.3,243.9 L726.2,243.9 L730.0,243.9" fill="none" stroke="#e8890c" stroke-width="3"/>
+  <text x="730" y="290" font-size="12" fill="#5a6f86" text-anchor="end">Distance along the survey line</text>
+</svg>
+                        <figcaption>Figure 2 – Principle of the gradiometer. The slow change that is common to both sensors cancels in the difference, and the gradient keeps the local anomaly. Illustrative curves, not real data.</figcaption>
+                    </figure>
+
+                    <p>Compared with a single magnetometer, the gradiometer has these advantages and limits:</p>
+
+                    <ul>
+                        <li><strong>No diurnal correction.</strong> Variations of the Earth’s field in time are common to both sensors and are removed without a base station.</li>
+                        <li><strong>Emphasis on near sources.</strong> The gradient falls off faster with distance than the total field, so shallow and small targets stand out and deep regional geology is suppressed.</li>
+                        <li><strong>Sharper anomalies.</strong> They are narrower, so two nearby targets can be separated more easily.</li>
+                        <li><strong>Less vessel noise.</strong> Interference that is common to both sensors, such as a distant disturbance, also cancels.</li>
+                        <li><strong>Baseline.</strong> A short baseline gives a small difference and less sensitivity to weak or deeper sources, while the noise of both sensors adds to the result, so the sensors must be well matched and recorded at the same time.</li>
+                    </ul>
+
+                    <p>The direction of the baseline defines what is measured. With the sensors in line along the track (longitudinal gradiometer) the gradient is measured along the survey line. With the sensors side by side across the track (transverse gradiometer) the difference between them also shows on which side of the line the target lies, which helps to locate it. Sensors placed one above the other give the vertical gradient, and arrays of several sensors on a frame are used for UXO surveys to cover a wide swath with good positioning of each target.</p>
+
+                    <p>The table below compares these methods with the pipetracker presented in the following chapters.</p>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr><th>Method</th><th>Type</th><th>Measures</th><th>Typical use</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Total field magnetometer</td><td>Passive</td><td>Magnitude of the total field</td><td>Wrecks, UXO, geology</td></tr>
+                                <tr><td>Gradiometer</td><td>Passive</td><td>Difference between two sensors</td><td>Small shallow targets, UXO, cables</td></tr>
+                                <tr><td>Pipetracker</td><td>Active (pulse induction)</td><td>Response to a transmitted pulse</td><td>Tracking pipelines and cables</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="chapter">
+                    <h3 id="introduction">4. The Pipetracker (Active Method)</h3>
+
+                    <p>Unlike the passive methods above, the pipetracker is an active system. The method works by using a magnetic field produced by current pulses in a number of search coils, usually 3, creating a field around a conductive target such as a pipeline.</p>
 
                     <p>Each time a pulse is terminated the magnetic field collapses and eddy currents are induced in the target, which in attempting to oppose the collapse of the primary field, produces a measurable signal in the search coils.</p>
 
@@ -124,7 +239,7 @@
                 </section>
 
                 <section class="chapter">
-                    <h3 id="target-strength">2. Target Strength</h3>
+                    <h3 id="target-strength">5. Target Strength</h3>
 
                     <p>Target strength is defined as a signal in microvolts, which would be received from a target if it were one meter directly below a one meter diameter coil.</p>
 
@@ -145,13 +260,13 @@
                 </section>
 
                 <section class="chapter">
-                    <h3 id="quality-codes">3. Quality Codes</h3>
+                    <h3 id="quality-codes">6. Quality Codes</h3>
 
-                    <p>Besides the position of the target, the system reports a <strong>quality code (QC)</strong> with each fix. Figure 1 shows how the area covered by the coils is divided into numbered zones: the code depends on where the target lies relative to the coil array, drawn as the three bars at the top of the figure.</p>
+                    <p>Besides the position of the target, the system reports a <strong>quality code (QC)</strong> with each fix. Figure 3 shows how the area covered by the coils is divided into numbered zones: the code depends on where the target lies relative to the coil array, drawn as the three bars at the top of the figure.</p>
 
                     <figure>
                         <img src="images/pipetracker_TSS.png" alt="Cross-section under the coil array divided into coloured zones labelled 00, 01, 02, 03, 22, 23, 30 and 99">
-                        <figcaption>Figure 1 – Quality code areas (Figure 6-2 of the system manual).</figcaption>
+                        <figcaption>Figure 3 – Quality code areas (Figure 6-2 of the system manual).</figcaption>
                     </figure>
 
                     <ul>
@@ -167,21 +282,21 @@
                 </section>
 
                 <section class="chapter">
-                    <h3 id="display">4. Reading the Display</h3>
+                    <h3 id="display">7. Reading the Display</h3>
 
-                    <p>Figure 2 shows the live display of the processing software (HydroPACT DeepView for Windows) during a run. It is split into a cross-section view, on top, and a history of the target position, below.</p>
+                    <p>Figure 4 shows the live display of the processing software (HydroPACT DeepView for Windows) during a run. It is split into a cross-section view, on top, and a history of the target position, below.</p>
 
                     <figure>
                         <img src="images/pipetracker_TSS_Display.png" alt="HydroPACT DeepView run window with cross-section, track history, target voltages and signal level bars">
-                        <figcaption>Figure 2 – Live monitoring in HydroPACT DeepView for Windows.</figcaption>
+                        <figcaption>Figure 4 – Live monitoring in HydroPACT DeepView for Windows.</figcaption>
                     </figure>
 
                     <ol class="steps">
                         <li><strong>Top readouts: ALT, LAT and VRT.</strong> They are +0.55 m, −0.47 m and +1.70 m in this example. LAT and VRT match the cross-section: the target (the circle) is plotted about half a metre to one side of the centre line and about 1.7 m below the coils. LAT is therefore the sideways offset and VRT the vertical distance to the target; ALT is the altitude, which here is 0.55 m.</li>
                         <li><strong>Cross-section (top panel).</strong> The coil array is drawn at 0 m, with a depth scale down to 5 m. The dashed red lines on each side and the white dashed line in the centre are the reference lines used to see how far the target is from the track.</li>
                         <li><strong>History (bottom panel).</strong> Each grey dash is a position of the target against distance from the centre line (−2 m to +2 m) as the vehicle moves. A pipeline appears as an almost vertical trail, and a trail that wanders sideways shows that the vehicle is not following the pipe closely. The COV readout is +1.41 m.</li>
-                        <li><strong>QC box.</strong> It shows the quality code of the current fix, 01 in this example, see Figure 1.</li>
-                        <li><strong>Target settings.</strong> The target scaling is 450 μV, the target diameter 11.4 cm and the jacket thickness 0.0 cm. The scaling relates to the target strength explained in chapter 2.</li>
+                        <li><strong>QC box.</strong> It shows the quality code of the current fix, 01 in this example, see Figure 3.</li>
+                        <li><strong>Target settings.</strong> The target scaling is 450 μV, the target diameter 11.4 cm and the jacket thickness 0.0 cm. The scaling relates to the target strength explained in chapter 5.</li>
                         <li><strong>Target voltages (S, C, P).</strong> They are the signals received by the three coils: 23 μV, 57 μV and 31 μV here. The centre coil is the strongest, so the target is close to the centre line, and the P coil is stronger than the S coil, which agrees with the small offset to one side shown by LAT.</li>
                         <li><strong>Target signal levels.</strong> The bars repeat the three signals on a logarithmic scale from 1 to 100,000 μV.</li>
                         <li><strong>Status bar.</strong> “440 Data – GOOD”, “440 Coil ON” and “Sys Err 0” confirm that data are arriving, the coil is transmitting and there are no system errors.</li>
@@ -196,7 +311,7 @@
     </footer>
 
     <script src="../../../i18n.js?v=1"></script>
-    <script src="../../hero-wave.js?v=2"></script>
+    <script src="../../hero-wave.js?v=3"></script>
     <script src="../../../nav.js?v=2"></script>
 </body>
 </html>
